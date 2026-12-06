@@ -1,6 +1,10 @@
 {
-  "last_updated": "2026-12-06T13:04:04.611390+00:00",
+  "last_updated": "2026-12-06T21:41:29.142886+00:00",
   "area_stats": {
+    "nordsjaelland": {
+      "avg_kr_per_m2": 57334,
+      "listing_count": 197
+    },
     "blaavand": {
       "avg_kr_per_m2": 32289,
       "listing_count": 139
@@ -33,10 +37,6 @@
       "avg_kr_per_m2": 24170,
       "listing_count": 31
     },
-    "nordsjaelland": {
-      "avg_kr_per_m2": 57305,
-      "listing_count": 196
-    },
     "falster": {
       "avg_kr_per_m2": 25233,
       "listing_count": 92
@@ -47,6 +47,115 @@
     }
   },
   "listings": [
+    {
+      "id": 2389259,
+      "haandvaerkertilbud": false,
+      "address": "Strandgårdshaven 17",
+      "postnummer": 3220,
+      "city": "Tisvildeleje",
+      "area": "nordsjaelland",
+      "area_label": "Nordsjælland",
+      "price": 2395000,
+      "m2": 38,
+      "grund_m2": 8499,
+      "byggeaar": 1960,
+      "kr_per_m2": 63026.0,
+      "dage_paa_markedet": 0,
+      "energimaerke": null,
+      "latitude": 56.06335,
+      "longitude": 12.0997,
+      "prisaendring_pct": null,
+      "prisaendring_kr": null,
+      "udbetaling": 120000,
+      "ejerudgift_md": 3363,
+      "link": "https://www.boliga.dk/bolig/2389259/strandgaardshaven-17-3220-tisvildeleje",
+      "first_seen": "2026-12-06T21:41:29.142886+00:00",
+      "sold_or_removed": false,
+      "price_cut_count": 0,
+      "was_relisted": false,
+      "mispricing": {
+        "distance_to_coast_m": 768,
+        "modelpris": 3168051,
+        "mispricing_pct": -24.4,
+        "pooled_with_area": false,
+        "comparables": [
+          {
+            "address": "Bakkefrydvej 5",
+            "sold_date": "2025-06-14T22:00:00.000Z",
+            "price": 3600000,
+            "size": 74,
+            "distance_km": 0.1
+          },
+          {
+            "address": "Hørmarken 2",
+            "sold_date": "2026-04-26T22:00:00.000Z",
+            "price": 3445000,
+            "size": 77,
+            "distance_km": 0.1
+          },
+          {
+            "address": "Stubvænget 5",
+            "sold_date": "2025-03-25T23:00:00.000Z",
+            "price": 4875000,
+            "size": 110,
+            "distance_km": 0.2
+          },
+          {
+            "address": "Stubvænget 3",
+            "sold_date": "2025-08-29T22:00:00.000Z",
+            "price": 3950000,
+            "size": 68,
+            "distance_km": 0.2
+          },
+          {
+            "address": "Bakkefrydvej 13",
+            "sold_date": "2026-08-25T22:00:00.000Z",
+            "price": 8300000,
+            "size": 140,
+            "distance_km": 0.2
+          }
+        ]
+      },
+      "nettoafkast": {
+        "bruttolejeindtaegt": 156200,
+        "efter_provision": 112464.0,
+        "driftsomkostninger": 28700,
+        "vedligehold": 29937.5,
+        "skat": 25440.0,
+        "nettoresultat": 28386.5,
+        "handelsomkostninger": 15000,
+        "koebspris_plus_handelsomkostninger": 2410000,
+        "nettoafkast": 0.011778630705394191,
+        "nettoafkast_pct": 1.18
+      },
+      "score": 65.1,
+      "score_breakdown": {
+        "score": 65.1,
+        "weights": {
+          "mispricing": 0.4,
+          "nettoafkast": 0.3,
+          "motivation": 0.2,
+          "kvalitet": 0.1
+        },
+        "mispricing_percentile": 93,
+        "nettoafkast_percentile": 82,
+        "motivation_percentile": 1,
+        "kvalitet_percentile": 33,
+        "motivation_detail": {
+          "score": 23.8,
+          "liggetid_dage": 0,
+          "liggetid_percentile": 1,
+          "prisnedslag_pct": 0,
+          "price_cut_count": 0,
+          "was_relisted": false,
+          "off_season_listing": true,
+          "compared_against": "postnummer: 3220"
+        },
+        "mispricing_available": true,
+        "nettoafkast_available": true
+      },
+      "reason": "24% under modelpris, 0 dage på markedet, 1.2% afkast"
+    },
     {
       "id": 2388919,
       "haandvaerkertilbud": false,
@@ -128,9 +237,9 @@
         "nettoafkast": 0.008529558011049723,
         "nettoafkast_pct": 0.85
       },
-      "score": 56.3,
+      "score": 56.2,
       "score_breakdown": {
-        "score": 56.3,
+        "score": 56.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -564,9 +673,9 @@
         "nettoafkast": 0.009061640211640212,
         "nettoafkast_pct": 0.91
       },
-      "score": 50.6,
+      "score": 50.5,
       "score_breakdown": {
-        "score": 50.6,
+        "score": 50.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -782,9 +891,9 @@
         "nettoafkast": 0.009759356725146199,
         "nettoafkast_pct": 0.98
       },
-      "score": 54.9,
+      "score": 54.8,
       "score_breakdown": {
-        "score": 54.9,
+        "score": 54.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -1011,7 +1120,7 @@
         },
         "mispricing_percentile": 94,
         "nettoafkast_percentile": 56,
-        "motivation_percentile": 5,
+        "motivation_percentile": 6,
         "kvalitet_percentile": 56,
         "motivation_detail": {
           "score": 30.0,
@@ -1109,9 +1218,9 @@
         "nettoafkast": 0.0041216157205240175,
         "nettoafkast_pct": 0.41
       },
-      "score": 59.1,
+      "score": 59.0,
       "score_breakdown": {
-        "score": 59.1,
+        "score": 59.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -1665,7 +1774,7 @@
         },
         "mispricing_percentile": 50,
         "nettoafkast_percentile": 7,
-        "motivation_percentile": 2,
+        "motivation_percentile": 3,
         "kvalitet_percentile": 57,
         "motivation_detail": {
           "score": 27.2,
@@ -1872,9 +1981,9 @@
         "nettoafkast": -0.0013081047381546134,
         "nettoafkast_pct": -0.13
       },
-      "score": 25.9,
+      "score": 25.8,
       "score_breakdown": {
-        "score": 25.9,
+        "score": 25.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -2602,7 +2711,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 60,
+        "mispricing_percentile": 59,
         "nettoafkast_percentile": 88,
         "motivation_percentile": 5,
         "kvalitet_percentile": 45,
@@ -2821,7 +2930,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 34,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 1,
         "kvalitet_percentile": 65,
         "motivation_detail": {
@@ -3258,7 +3367,7 @@
         },
         "mispricing_percentile": 74,
         "nettoafkast_percentile": 50,
-        "motivation_percentile": 2,
+        "motivation_percentile": 3,
         "kvalitet_percentile": 67,
         "motivation_detail": {
           "score": 27.2,
@@ -3574,9 +3683,9 @@
         "nettoafkast": -0.0016845656192236598,
         "nettoafkast_pct": -0.17
       },
-      "score": 51.5,
+      "score": 51.6,
       "score_breakdown": {
-        "score": 51.5,
+        "score": 51.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -3584,13 +3693,13 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 97,
-        "nettoafkast_percentile": 30,
+        "nettoafkast_percentile": 29,
         "motivation_percentile": 1,
         "kvalitet_percentile": 37,
         "motivation_detail": {
-          "score": 23.6,
+          "score": 24.6,
           "liggetid_dage": 6,
-          "liggetid_percentile": 1,
+          "liggetid_percentile": 4,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": false,
@@ -3901,9 +4010,9 @@
         "nettoafkast": 0.016610199004975124,
         "nettoafkast_pct": 1.66
       },
-      "score": 70.4,
+      "score": 70.5,
       "score_breakdown": {
-        "score": 70.4,
+        "score": 70.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -4010,9 +4119,9 @@
         "nettoafkast": 0.007807466063348417,
         "nettoafkast_pct": 0.78
       },
-      "score": 61.7,
+      "score": 61.6,
       "score_breakdown": {
-        "score": 61.7,
+        "score": 61.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -4228,9 +4337,9 @@
         "nettoafkast": 0.007428534031413613,
         "nettoafkast_pct": 0.74
       },
-      "score": 67.7,
+      "score": 67.6,
       "score_breakdown": {
-        "score": 67.7,
+        "score": 67.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -4882,9 +4991,9 @@
         "nettoafkast": 0.0019317275747508305,
         "nettoafkast_pct": 0.19
       },
-      "score": 37.8,
+      "score": 37.7,
       "score_breakdown": {
-        "score": 37.8,
+        "score": 37.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -5111,7 +5220,7 @@
         },
         "mispricing_percentile": 35,
         "nettoafkast_percentile": 35,
-        "motivation_percentile": 5,
+        "motivation_percentile": 6,
         "kvalitet_percentile": 43,
         "motivation_detail": {
           "score": 30.0,
@@ -5764,7 +5873,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 28,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 3,
         "kvalitet_percentile": 71,
         "motivation_detail": {
@@ -6190,9 +6299,9 @@
         "nettoafkast": 0.011852847088931542,
         "nettoafkast_pct": 1.19
       },
-      "score": 57.2,
+      "score": 57.1,
       "score_breakdown": {
-        "score": 57.2,
+        "score": 57.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -6408,9 +6517,9 @@
         "nettoafkast": -0.0021891763588891525,
         "nettoafkast_pct": -0.22
       },
-      "score": 18.8,
+      "score": 18.9,
       "score_breakdown": {
-        "score": 18.8,
+        "score": 18.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -6526,7 +6635,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 72,
+        "mispricing_percentile": 71,
         "nettoafkast_percentile": 66,
         "motivation_percentile": 7,
         "kvalitet_percentile": 29,
@@ -6953,9 +7062,9 @@
         "nettoafkast": 0.009090959409594096,
         "nettoafkast_pct": 0.91
       },
-      "score": 49.5,
+      "score": 49.4,
       "score_breakdown": {
-        "score": 49.5,
+        "score": 49.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -7248,7 +7357,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 44,
-        "nettoafkast_percentile": 30,
+        "nettoafkast_percentile": 29,
         "motivation_percentile": 8,
         "kvalitet_percentile": 39,
         "motivation_detail": {
@@ -8012,7 +8121,7 @@
         },
         "mispricing_percentile": 16,
         "nettoafkast_percentile": 38,
-        "motivation_percentile": 4,
+        "motivation_percentile": 5,
         "kvalitet_percentile": 64,
         "motivation_detail": {
           "score": 29.1,
@@ -8230,7 +8339,7 @@
         },
         "mispricing_percentile": 16,
         "nettoafkast_percentile": 48,
-        "motivation_percentile": 1,
+        "motivation_percentile": 0,
         "kvalitet_percentile": 34,
         "motivation_detail": {
           "score": 23.6,
@@ -9824,7 +9933,7 @@
         "mispricing_percentile": 57,
         "nettoafkast_percentile": 39,
         "motivation_percentile": 7,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 31.0,
           "liggetid_dage": 16,
@@ -10761,7 +10870,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 85,
-        "nettoafkast_percentile": 79,
+        "nettoafkast_percentile": 78,
         "motivation_percentile": 6,
         "kvalitet_percentile": 59,
         "motivation_detail": {
@@ -10870,7 +10979,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 32,
-        "nettoafkast_percentile": 71,
+        "nettoafkast_percentile": 70,
         "motivation_percentile": 5,
         "kvalitet_percentile": 43,
         "motivation_detail": {
@@ -11090,7 +11199,7 @@
         "mispricing_percentile": 12,
         "nettoafkast_percentile": 10,
         "motivation_percentile": 4,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 28.6,
           "liggetid_dage": 17,
@@ -11769,7 +11878,7 @@
         "mispricing_percentile": 45,
         "nettoafkast_percentile": 73,
         "motivation_percentile": 9,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 34.5,
           "liggetid_dage": 18,
@@ -11975,9 +12084,9 @@
         "nettoafkast": -0.00012407407407407408,
         "nettoafkast_pct": -0.01
       },
-      "score": 34.3,
+      "score": 34.2,
       "score_breakdown": {
-        "score": 34.3,
+        "score": 34.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -12311,7 +12420,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 32,
+        "mispricing_percentile": 31,
         "nettoafkast_percentile": 31,
         "motivation_percentile": 5,
         "kvalitet_percentile": 65,
@@ -13510,7 +13619,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 60,
+        "mispricing_percentile": 59,
         "nettoafkast_percentile": 82,
         "motivation_percentile": 35,
         "kvalitet_percentile": 40,
@@ -13610,9 +13719,9 @@
         "nettoafkast": 0.007129236330772707,
         "nettoafkast_pct": 0.71
       },
-      "score": 55.1,
+      "score": 55.0,
       "score_breakdown": {
-        "score": 55.1,
+        "score": 55.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -13620,7 +13729,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 59,
-        "nettoafkast_percentile": 71,
+        "nettoafkast_percentile": 70,
         "motivation_percentile": 35,
         "kvalitet_percentile": 34,
         "motivation_detail": {
@@ -13719,9 +13828,9 @@
         "nettoafkast": -0.0014455176577120434,
         "nettoafkast_pct": -0.14
       },
-      "score": 49.2,
+      "score": 49.1,
       "score_breakdown": {
-        "score": 49.2,
+        "score": 49.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -13937,9 +14046,9 @@
         "nettoafkast": 0.009828109452736319,
         "nettoafkast_pct": 0.98
       },
-      "score": 55.7,
+      "score": 55.6,
       "score_breakdown": {
-        "score": 55.7,
+        "score": 55.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -14155,9 +14264,9 @@
         "nettoafkast": -0.0074186712983065565,
         "nettoafkast_pct": -0.74
       },
-      "score": 33.7,
+      "score": 34.0,
       "score_breakdown": {
-        "score": 33.7,
+        "score": 34.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -14166,12 +14275,12 @@
         },
         "mispricing_percentile": 59,
         "nettoafkast_percentile": 5,
-        "motivation_percentile": 13,
+        "motivation_percentile": 15,
         "kvalitet_percentile": 61,
         "motivation_detail": {
-          "score": 39.4,
+          "score": 40.4,
           "liggetid_dage": 23,
-          "liggetid_percentile": 4,
+          "liggetid_percentile": 6,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -14264,9 +14373,9 @@
         "nettoafkast": -0.003373785198106155,
         "nettoafkast_pct": -0.34
       },
-      "score": 34.4,
+      "score": 34.3,
       "score_breakdown": {
-        "score": 34.4,
+        "score": 34.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -14700,9 +14809,9 @@
         "nettoafkast": 0.009918199233716476,
         "nettoafkast_pct": 0.99
       },
-      "score": 66.2,
+      "score": 66.1,
       "score_breakdown": {
-        "score": 66.2,
+        "score": 66.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -14809,9 +14918,9 @@
         "nettoafkast": 0.007761625282167043,
         "nettoafkast_pct": 0.78
       },
-      "score": 60.1,
+      "score": 60.0,
       "score_breakdown": {
-        "score": 60.1,
+        "score": 60.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -14918,9 +15027,9 @@
         "nettoafkast": 0.006122199170124481,
         "nettoafkast_pct": 0.61
       },
-      "score": 49.4,
+      "score": 49.3,
       "score_breakdown": {
-        "score": 49.4,
+        "score": 49.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -15038,7 +15147,7 @@
         },
         "mispricing_percentile": 61,
         "nettoafkast_percentile": 75,
-        "motivation_percentile": 20,
+        "motivation_percentile": 21,
         "kvalitet_percentile": 53,
         "motivation_detail": {
           "score": 43.0,
@@ -15254,7 +15363,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 4,
+        "mispricing_percentile": 3,
         "nettoafkast_percentile": 7,
         "motivation_percentile": 17,
         "kvalitet_percentile": 28,
@@ -15572,9 +15681,9 @@
         "nettoafkast": 0.004448692937963324,
         "nettoafkast_pct": 0.44
       },
-      "score": 55.5,
+      "score": 55.4,
       "score_breakdown": {
-        "score": 55.5,
+        "score": 55.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -16086,7 +16195,7 @@
         },
         "mispricing_percentile": 50,
         "nettoafkast_percentile": 46,
-        "motivation_percentile": 18,
+        "motivation_percentile": 19,
         "kvalitet_percentile": 25,
         "motivation_detail": {
           "score": 42.2,
@@ -16293,9 +16402,9 @@
         "nettoafkast": -0.010779832426870499,
         "nettoafkast_pct": -1.08
       },
-      "score": 7.7,
+      "score": 8.0,
       "score_breakdown": {
-        "score": 7.7,
+        "score": 8.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -16304,12 +16413,12 @@
         },
         "mispricing_percentile": 5,
         "nettoafkast_percentile": 0,
-        "motivation_percentile": 14,
+        "motivation_percentile": 16,
         "kvalitet_percentile": 26,
         "motivation_detail": {
-          "score": 40.2,
+          "score": 41.2,
           "liggetid_dage": 25,
-          "liggetid_percentile": 7,
+          "liggetid_percentile": 9,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -16521,7 +16630,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 96,
-        "nettoafkast_percentile": 71,
+        "nettoafkast_percentile": 70,
         "motivation_percentile": 15,
         "kvalitet_percentile": 50,
         "motivation_detail": {
@@ -16947,9 +17056,9 @@
         "nettoafkast": 0.0004737250554323725,
         "nettoafkast_pct": 0.05
       },
-      "score": 47.5,
+      "score": 47.4,
       "score_breakdown": {
-        "score": 47.5,
+        "score": 47.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -17819,9 +17928,9 @@
         "nettoafkast": -0.0008998007401081697,
         "nettoafkast_pct": -0.09
       },
-      "score": 22.5,
+      "score": 22.4,
       "score_breakdown": {
-        "score": 22.5,
+        "score": 22.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -19096,7 +19205,7 @@
         },
         "mispricing_percentile": 72,
         "nettoafkast_percentile": 58,
-        "motivation_percentile": 39,
+        "motivation_percentile": 40,
         "kvalitet_percentile": 50,
         "motivation_detail": {
           "score": 48.7,
@@ -19194,9 +19303,9 @@
         "nettoafkast": 0.009891494845360825,
         "nettoafkast_pct": 0.99
       },
-      "score": 55.5,
+      "score": 55.4,
       "score_breakdown": {
-        "score": 55.5,
+        "score": 55.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -19630,9 +19739,9 @@
         "nettoafkast": 0.001045729537366548,
         "nettoafkast_pct": 0.1
       },
-      "score": 62.0,
+      "score": 61.9,
       "score_breakdown": {
-        "score": 62.0,
+        "score": 61.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -20611,9 +20720,9 @@
         "nettoafkast": 0.00406070110701107,
         "nettoafkast_pct": 0.41
       },
-      "score": 28.6,
+      "score": 28.5,
       "score_breakdown": {
-        "score": 28.6,
+        "score": 28.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -21265,9 +21374,9 @@
         "nettoafkast": 0.017221523178807947,
         "nettoafkast_pct": 1.72
       },
-      "score": 70.4,
+      "score": 70.3,
       "score_breakdown": {
-        "score": 70.4,
+        "score": 70.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -22246,9 +22355,9 @@
         "nettoafkast": 0.0001922993492407809,
         "nettoafkast_pct": 0.02
       },
-      "score": 46.3,
+      "score": 46.2,
       "score_breakdown": {
-        "score": 46.3,
+        "score": 46.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -22355,9 +22464,9 @@
         "nettoafkast": -0.0026908633696563285,
         "nettoafkast_pct": -0.27
       },
-      "score": 32.6,
+      "score": 32.5,
       "score_breakdown": {
-        "score": 32.6,
+        "score": 32.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -22582,7 +22691,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 54,
+        "mispricing_percentile": 53,
         "nettoafkast_percentile": 6,
         "motivation_percentile": 43,
         "kvalitet_percentile": 57,
@@ -23009,9 +23118,9 @@
         "nettoafkast": 0.002256998738965952,
         "nettoafkast_pct": 0.23
       },
-      "score": 55.8,
+      "score": 55.7,
       "score_breakdown": {
-        "score": 55.8,
+        "score": 55.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -23881,9 +23990,9 @@
         "nettoafkast": 0.018608015267175572,
         "nettoafkast_pct": 1.86
       },
-      "score": 67.7,
+      "score": 67.6,
       "score_breakdown": {
-        "score": 67.7,
+        "score": 67.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -24099,9 +24208,9 @@
         "nettoafkast": 0.011331286549707602,
         "nettoafkast_pct": 1.13
       },
-      "score": 68.3,
+      "score": 68.2,
       "score_breakdown": {
-        "score": 68.3,
+        "score": 68.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -24535,9 +24644,9 @@
         "nettoafkast": -0.0010985564304461942,
         "nettoafkast_pct": -0.11
       },
-      "score": 50.4,
+      "score": 50.3,
       "score_breakdown": {
-        "score": 50.4,
+        "score": 50.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -25625,9 +25734,9 @@
         "nettoafkast": 0.009455534709193246,
         "nettoafkast_pct": 0.95
       },
-      "score": 64.5,
+      "score": 64.4,
       "score_breakdown": {
-        "score": 64.5,
+        "score": 64.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -25692,9 +25801,9 @@
         "nettoafkast": 0.056018320610687025,
         "nettoafkast_pct": 5.6
       },
-      "score": 62.1,
+      "score": 62.2,
       "score_breakdown": {
-        "score": 62.1,
+        "score": 62.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -25910,9 +26019,9 @@
         "nettoafkast": 0.006928354978354978,
         "nettoafkast_pct": 0.69
       },
-      "score": 40.5,
+      "score": 40.4,
       "score_breakdown": {
-        "score": 40.5,
+        "score": 40.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -26860,7 +26969,7 @@
         },
         "mispricing_percentile": 50,
         "nettoafkast_percentile": 100,
-        "motivation_percentile": 39,
+        "motivation_percentile": 40,
         "kvalitet_percentile": 55,
         "motivation_detail": {
           "score": 48.7,
@@ -27078,7 +27187,7 @@
         },
         "mispricing_percentile": 67,
         "nettoafkast_percentile": 54,
-        "motivation_percentile": 55,
+        "motivation_percentile": 56,
         "kvalitet_percentile": 55,
         "motivation_detail": {
           "score": 54.1,
@@ -27503,9 +27612,9 @@
         "nettoafkast": 0.0025374538745387455,
         "nettoafkast_pct": 0.25
       },
-      "score": 52.6,
+      "score": 52.5,
       "score_breakdown": {
-        "score": 52.6,
+        "score": 52.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -27839,7 +27948,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 35,
+        "mispricing_percentile": 34,
         "nettoafkast_percentile": 36,
         "motivation_percentile": 48,
         "kvalitet_percentile": 53,
@@ -28048,9 +28157,9 @@
         "nettoafkast": 0.008087440758293839,
         "nettoafkast_pct": 0.81
       },
-      "score": 58.5,
+      "score": 58.4,
       "score_breakdown": {
-        "score": 58.5,
+        "score": 58.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -28168,7 +28277,7 @@
         },
         "mispricing_percentile": 13,
         "nettoafkast_percentile": 21,
-        "motivation_percentile": 25,
+        "motivation_percentile": 26,
         "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 44.6,
@@ -28920,16 +29029,16 @@
         "nettoafkast": 0.005524688796680498,
         "nettoafkast_pct": 0.55
       },
-      "score": 50.7,
+      "score": 50.6,
       "score_breakdown": {
-        "score": 50.7,
+        "score": 50.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 35,
+        "mispricing_percentile": 34,
         "nettoafkast_percentile": 65,
         "motivation_percentile": 58,
         "kvalitet_percentile": 57,
@@ -29147,7 +29256,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 86,
+        "mispricing_percentile": 85,
         "nettoafkast_percentile": 81,
         "motivation_percentile": 45,
         "kvalitet_percentile": 46,
@@ -29256,7 +29365,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 36,
+        "mispricing_percentile": 35,
         "nettoafkast_percentile": 85,
         "motivation_percentile": 58,
         "kvalitet_percentile": 68,
@@ -29356,9 +29465,9 @@
         "nettoafkast": 0.006476532769556026,
         "nettoafkast_pct": 0.65
       },
-      "score": 63.2,
+      "score": 63.1,
       "score_breakdown": {
-        "score": 63.2,
+        "score": 63.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -29465,9 +29574,9 @@
         "nettoafkast": 0.0026466374850775964,
         "nettoafkast_pct": 0.26
       },
-      "score": 57.3,
+      "score": 57.2,
       "score_breakdown": {
-        "score": 57.3,
+        "score": 57.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -29792,9 +29901,9 @@
         "nettoafkast": 0.019329432624113477,
         "nettoafkast_pct": 1.93
       },
-      "score": 72.8,
+      "score": 72.7,
       "score_breakdown": {
-        "score": 72.8,
+        "score": 72.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -30119,9 +30228,9 @@
         "nettoafkast": 0.0028573490813648293,
         "nettoafkast_pct": 0.29
       },
-      "score": 56.6,
+      "score": 56.5,
       "score_breakdown": {
-        "score": 56.6,
+        "score": 56.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -30991,9 +31100,9 @@
         "nettoafkast": 0.0066746073298429315,
         "nettoafkast_pct": 0.67
       },
-      "score": 62.4,
+      "score": 62.3,
       "score_breakdown": {
-        "score": 62.4,
+        "score": 62.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -31001,7 +31110,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 72,
-        "nettoafkast_percentile": 69,
+        "nettoafkast_percentile": 68,
         "motivation_percentile": 35,
         "kvalitet_percentile": 60,
         "motivation_detail": {
@@ -31972,9 +32081,9 @@
         "nettoafkast": 0.0054518,
         "nettoafkast_pct": 0.55
       },
-      "score": 58.1,
+      "score": 58.0,
       "score_breakdown": {
-        "score": 58.1,
+        "score": 58.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -32299,9 +32408,9 @@
         "nettoafkast": 0.00022765895106944037,
         "nettoafkast_pct": 0.02
       },
-      "score": 46.7,
+      "score": 46.6,
       "score_breakdown": {
-        "score": 46.7,
+        "score": 46.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -33072,7 +33181,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 81,
-        "nettoafkast_percentile": 58,
+        "nettoafkast_percentile": 57,
         "motivation_percentile": 32,
         "kvalitet_percentile": 62,
         "motivation_detail": {
@@ -33617,7 +33726,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 70,
-        "nettoafkast_percentile": 22,
+        "nettoafkast_percentile": 21,
         "motivation_percentile": 22,
         "kvalitet_percentile": 31,
         "motivation_detail": {
@@ -34152,9 +34261,9 @@
         "nettoafkast": 0.0001330899435778294,
         "nettoafkast_pct": 0.01
       },
-      "score": 54.5,
+      "score": 54.4,
       "score_breakdown": {
-        "score": 54.5,
+        "score": 54.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -34261,9 +34370,9 @@
         "nettoafkast": 0.010811354581673307,
         "nettoafkast_pct": 1.08
       },
-      "score": 73.5,
+      "score": 73.4,
       "score_breakdown": {
-        "score": 73.5,
+        "score": 73.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -34380,7 +34489,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 44,
-        "nettoafkast_percentile": 69,
+        "nettoafkast_percentile": 68,
         "motivation_percentile": 51,
         "kvalitet_percentile": 71,
         "motivation_detail": {
@@ -34479,9 +34588,9 @@
         "nettoafkast": 0.007700496414782129,
         "nettoafkast_pct": 0.77
       },
-      "score": 75.9,
+      "score": 75.8,
       "score_breakdown": {
-        "score": 75.9,
+        "score": 75.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -34588,9 +34697,9 @@
         "nettoafkast": 0.0024101328903654486,
         "nettoafkast_pct": 0.24
       },
-      "score": 67.6,
+      "score": 67.5,
       "score_breakdown": {
-        "score": 67.6,
+        "score": 67.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -34806,9 +34915,9 @@
         "nettoafkast": -0.002772402327514547,
         "nettoafkast_pct": -0.28
       },
-      "score": 32.5,
+      "score": 32.4,
       "score_breakdown": {
-        "score": 32.5,
+        "score": 32.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -34927,7 +35036,7 @@
         "mispricing_percentile": 16,
         "nettoafkast_percentile": 20,
         "motivation_percentile": 52,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 52.9,
           "liggetid_dage": 57,
@@ -35351,9 +35460,9 @@
         "nettoafkast": 0.006644537375849451,
         "nettoafkast_pct": 0.66
       },
-      "score": 66.3,
+      "score": 66.2,
       "score_breakdown": {
-        "score": 66.3,
+        "score": 66.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -35678,9 +35787,9 @@
         "nettoafkast": 0.009828109452736319,
         "nettoafkast_pct": 0.98
       },
-      "score": 59.4,
+      "score": 59.3,
       "score_breakdown": {
-        "score": 59.4,
+        "score": 59.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -36005,9 +36114,9 @@
         "nettoafkast": -0.004591522958653647,
         "nettoafkast_pct": -0.46
       },
-      "score": 39.1,
+      "score": 39.0,
       "score_breakdown": {
-        "score": 39.1,
+        "score": 39.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -37171,7 +37280,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 89,
+        "mispricing_percentile": 88,
         "nettoafkast_percentile": 82,
         "motivation_percentile": 43,
         "kvalitet_percentile": 51,
@@ -37489,9 +37598,9 @@
         "nettoafkast": 0.0024101328903654486,
         "nettoafkast_pct": 0.24
       },
-      "score": 65.5,
+      "score": 65.4,
       "score_breakdown": {
-        "score": 65.5,
+        "score": 65.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -38548,7 +38657,7 @@
         },
         "mispricing_percentile": 27,
         "nettoafkast_percentile": 12,
-        "motivation_percentile": 54,
+        "motivation_percentile": 55,
         "kvalitet_percentile": 36,
         "motivation_detail": {
           "score": 53.7,
@@ -38982,7 +39091,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 61,
+        "mispricing_percentile": 60,
         "nettoafkast_percentile": 13,
         "motivation_percentile": 58,
         "kvalitet_percentile": 66,
@@ -39093,7 +39202,7 @@
         },
         "mispricing_percentile": 10,
         "nettoafkast_percentile": 12,
-        "motivation_percentile": 54,
+        "motivation_percentile": 55,
         "kvalitet_percentile": 66,
         "motivation_detail": {
           "score": 53.7,
@@ -39636,7 +39745,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 68,
+        "mispricing_percentile": 67,
         "nettoafkast_percentile": 48,
         "motivation_percentile": 57,
         "kvalitet_percentile": 28,
@@ -39746,7 +39855,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 62,
-        "nettoafkast_percentile": 58,
+        "nettoafkast_percentile": 57,
         "motivation_percentile": 71,
         "kvalitet_percentile": 40,
         "motivation_detail": {
@@ -40063,9 +40172,9 @@
         "nettoafkast": 0.010207527443805542,
         "nettoafkast_pct": 1.02
       },
-      "score": 75.8,
+      "score": 75.7,
       "score_breakdown": {
-        "score": 75.8,
+        "score": 75.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -40074,7 +40183,7 @@
         },
         "mispricing_percentile": 92,
         "nettoafkast_percentile": 79,
-        "motivation_percentile": 55,
+        "motivation_percentile": 56,
         "kvalitet_percentile": 41,
         "motivation_detail": {
           "score": 54.1,
@@ -40935,9 +41044,9 @@
         "nettoafkast": 0.0034867486338797816,
         "nettoafkast_pct": 0.35
       },
-      "score": 38.0,
+      "score": 37.9,
       "score_breakdown": {
-        "score": 38.0,
+        "score": 37.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -41153,9 +41262,9 @@
         "nettoafkast": 0.018308156028368796,
         "nettoafkast_pct": 1.83
       },
-      "score": 75.0,
+      "score": 74.9,
       "score_breakdown": {
-        "score": 75.0,
+        "score": 74.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -41480,9 +41589,9 @@
         "nettoafkast": 0.02117892561983471,
         "nettoafkast_pct": 2.12
       },
-      "score": 76.8,
+      "score": 76.7,
       "score_breakdown": {
-        "score": 76.8,
+        "score": 76.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -41818,7 +41927,7 @@
         },
         "mispricing_percentile": 25,
         "nettoafkast_percentile": 35,
-        "motivation_percentile": 20,
+        "motivation_percentile": 21,
         "kvalitet_percentile": 60,
         "motivation_detail": {
           "score": 43.0,
@@ -42461,9 +42570,9 @@
         "nettoafkast": 0.004633674963396779,
         "nettoafkast_pct": 0.46
       },
-      "score": 69.1,
+      "score": 69.0,
       "score_breakdown": {
-        "score": 69.1,
+        "score": 69.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -42570,9 +42679,9 @@
         "nettoafkast": 0.01397579185520362,
         "nettoafkast_pct": 1.4
       },
-      "score": 62.1,
+      "score": 62.0,
       "score_breakdown": {
-        "score": 62.1,
+        "score": 62.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -42897,9 +43006,9 @@
         "nettoafkast": 0.0007949703108627314,
         "nettoafkast_pct": 0.08
       },
-      "score": 42.1,
+      "score": 42.0,
       "score_breakdown": {
-        "score": 42.1,
+        "score": 42.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -43127,7 +43236,7 @@
         "mispricing_percentile": 82,
         "nettoafkast_percentile": 28,
         "motivation_percentile": 10,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 35.4,
           "liggetid_dage": 68,
@@ -43224,9 +43333,9 @@
         "nettoafkast": 0.010997120418848167,
         "nettoafkast_pct": 1.1
       },
-      "score": 68.3,
+      "score": 68.2,
       "score_breakdown": {
-        "score": 68.3,
+        "score": 68.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -43291,9 +43400,9 @@
         "nettoafkast": 0.0031647469458987785,
         "nettoafkast_pct": 0.32
       },
-      "score": 43.7,
+      "score": 43.6,
       "score_breakdown": {
-        "score": 43.7,
+        "score": 43.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -43509,9 +43618,9 @@
         "nettoafkast": -0.00047297019527235354,
         "nettoafkast_pct": -0.05
       },
-      "score": 34.4,
+      "score": 34.6,
       "score_breakdown": {
-        "score": 34.4,
+        "score": 34.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -43520,12 +43629,12 @@
         },
         "mispricing_percentile": 46,
         "nettoafkast_percentile": 36,
-        "motivation_percentile": 7,
+        "motivation_percentile": 8,
         "kvalitet_percentile": 39,
         "motivation_detail": {
-          "score": 31.0,
+          "score": 31.9,
           "liggetid_dage": 69,
-          "liggetid_percentile": 9,
+          "liggetid_percentile": 12,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -43727,9 +43836,9 @@
         "nettoafkast": -0.00266131221719457,
         "nettoafkast_pct": -0.27
       },
-      "score": 44.5,
+      "score": 44.4,
       "score_breakdown": {
-        "score": 44.5,
+        "score": 44.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -43836,9 +43945,9 @@
         "nettoafkast": 0.008854810495626822,
         "nettoafkast_pct": 0.89
       },
-      "score": 61.1,
+      "score": 61.0,
       "score_breakdown": {
-        "score": 61.1,
+        "score": 61.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -43945,9 +44054,9 @@
         "nettoafkast": 0.00252082565425728,
         "nettoafkast_pct": 0.25
       },
-      "score": 50.7,
+      "score": 50.6,
       "score_breakdown": {
-        "score": 50.7,
+        "score": 50.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -44163,9 +44272,9 @@
         "nettoafkast": 0.00010660112359550562,
         "nettoafkast_pct": 0.01
       },
-      "score": 42.5,
+      "score": 42.4,
       "score_breakdown": {
-        "score": 42.5,
+        "score": 42.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -44175,7 +44284,7 @@
         "mispricing_percentile": 55,
         "nettoafkast_percentile": 40,
         "motivation_percentile": 13,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 39.4,
           "liggetid_dage": 71,
@@ -44719,7 +44828,7 @@
         },
         "mispricing_percentile": 37,
         "nettoafkast_percentile": 37,
-        "motivation_percentile": 64,
+        "motivation_percentile": 63,
         "kvalitet_percentile": 36,
         "motivation_detail": {
           "score": 58.0,
@@ -44817,9 +44926,9 @@
         "nettoafkast": 0.005523895582329318,
         "nettoafkast_pct": 0.55
       },
-      "score": 53.1,
+      "score": 53.0,
       "score_breakdown": {
-        "score": 53.1,
+        "score": 53.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -45471,9 +45580,9 @@
         "nettoafkast": 0.004340337711069418,
         "nettoafkast_pct": 0.43
       },
-      "score": 32.2,
+      "score": 32.1,
       "score_breakdown": {
-        "score": 32.2,
+        "score": 32.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -46452,9 +46561,9 @@
         "nettoafkast": -0.0008210578842315369,
         "nettoafkast_pct": -0.08
       },
-      "score": 39.0,
+      "score": 39.1,
       "score_breakdown": {
-        "score": 39.0,
+        "score": 39.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -46463,12 +46572,12 @@
         },
         "mispricing_percentile": 49,
         "nettoafkast_percentile": 35,
-        "motivation_percentile": 8,
+        "motivation_percentile": 9,
         "kvalitet_percentile": 73,
         "motivation_detail": {
-          "score": 31.8,
+          "score": 32.7,
           "liggetid_dage": 74,
-          "liggetid_percentile": 12,
+          "liggetid_percentile": 14,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -46561,9 +46670,9 @@
         "nettoafkast": 0.008285612788632327,
         "nettoafkast_pct": 0.83
       },
-      "score": 47.4,
+      "score": 47.3,
       "score_breakdown": {
-        "score": 47.4,
+        "score": 47.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -46572,7 +46681,7 @@
         },
         "mispricing_percentile": 41,
         "nettoafkast_percentile": 74,
-        "motivation_percentile": 25,
+        "motivation_percentile": 26,
         "kvalitet_percentile": 36,
         "motivation_detail": {
           "score": 44.6,
@@ -46997,9 +47106,9 @@
         "nettoafkast": 0.014430874147551146,
         "nettoafkast_pct": 1.44
       },
-      "score": 65.3,
+      "score": 65.2,
       "score_breakdown": {
-        "score": 65.3,
+        "score": 65.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -47324,9 +47433,9 @@
         "nettoafkast": 0.005380278884462152,
         "nettoafkast_pct": 0.54
       },
-      "score": 52.1,
+      "score": 52.0,
       "score_breakdown": {
-        "score": 52.1,
+        "score": 52.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -47542,9 +47651,9 @@
         "nettoafkast": 0.01397579185520362,
         "nettoafkast_pct": 1.4
       },
-      "score": 42.7,
+      "score": 42.8,
       "score_breakdown": {
-        "score": 42.7,
+        "score": 42.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -48196,9 +48305,9 @@
         "nettoafkast": 0.004695210727969349,
         "nettoafkast_pct": 0.47
       },
-      "score": 50.6,
+      "score": 50.5,
       "score_breakdown": {
-        "score": 50.6,
+        "score": 50.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -48428,9 +48537,9 @@
         "motivation_percentile": 9,
         "kvalitet_percentile": 27,
         "motivation_detail": {
-          "score": 32.6,
+          "score": 33.5,
           "liggetid_dage": 79,
-          "liggetid_percentile": 14,
+          "liggetid_percentile": 17,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -48523,9 +48632,9 @@
         "nettoafkast": 0.00883586387434555,
         "nettoafkast_pct": 0.88
       },
-      "score": 58.5,
+      "score": 58.4,
       "score_breakdown": {
-        "score": 58.5,
+        "score": 58.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -48632,9 +48741,9 @@
         "nettoafkast": 0.00406070110701107,
         "nettoafkast_pct": 0.41
       },
-      "score": 57.0,
+      "score": 56.9,
       "score_breakdown": {
-        "score": 57.0,
+        "score": 56.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -49476,9 +49585,9 @@
         "motivation_percentile": 9,
         "kvalitet_percentile": 36,
         "motivation_detail": {
-          "score": 33.4,
+          "score": 34.2,
           "liggetid_dage": 80,
-          "liggetid_percentile": 17,
+          "liggetid_percentile": 19,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -49581,7 +49690,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 68,
-        "nettoafkast_percentile": 30,
+        "nettoafkast_percentile": 29,
         "motivation_percentile": 23,
         "kvalitet_percentile": 45,
         "motivation_detail": {
@@ -49909,7 +50018,7 @@
         },
         "mispricing_percentile": 54,
         "nettoafkast_percentile": 64,
-        "motivation_percentile": 18,
+        "motivation_percentile": 19,
         "kvalitet_percentile": 37,
         "motivation_detail": {
           "score": 42.2,
@@ -50194,12 +50303,12 @@
         },
         "mispricing_percentile": 36,
         "nettoafkast_percentile": 1,
-        "motivation_percentile": 9,
+        "motivation_percentile": 10,
         "kvalitet_percentile": 27,
         "motivation_detail": {
-          "score": 34.1,
+          "score": 35.0,
           "liggetid_dage": 81,
-          "liggetid_percentile": 20,
+          "liggetid_percentile": 22,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -50302,7 +50411,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 8,
-        "nettoafkast_percentile": 22,
+        "nettoafkast_percentile": 21,
         "motivation_percentile": 11,
         "kvalitet_percentile": 40,
         "motivation_detail": {
@@ -50401,9 +50510,9 @@
         "nettoafkast": 0.007774378109452736,
         "nettoafkast_pct": 0.78
       },
-      "score": 66.1,
+      "score": 66.0,
       "score_breakdown": {
-        "score": 66.1,
+        "score": 66.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -50728,9 +50837,9 @@
         "nettoafkast": 0.008917251461988305,
         "nettoafkast_pct": 0.89
       },
-      "score": 60.5,
+      "score": 60.4,
       "score_breakdown": {
-        "score": 60.5,
+        "score": 60.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -51231,9 +51340,9 @@
         "nettoafkast": 0.004371992481203008,
         "nettoafkast_pct": 0.44
       },
-      "score": 50.5,
+      "score": 50.4,
       "score_breakdown": {
-        "score": 50.5,
+        "score": 50.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -51558,9 +51667,9 @@
         "nettoafkast": -0.0015935530085959884,
         "nettoafkast_pct": -0.16
       },
-      "score": 43.6,
+      "score": 43.5,
       "score_breakdown": {
-        "score": 43.6,
+        "score": 43.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -51677,7 +51786,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 45,
-        "nettoafkast_percentile": 58,
+        "nettoafkast_percentile": 57,
         "motivation_percentile": 21,
         "kvalitet_percentile": 50,
         "motivation_detail": {
@@ -51776,9 +51885,9 @@
         "nettoafkast": 0.005141341991341991,
         "nettoafkast_pct": 0.51
       },
-      "score": 47.3,
+      "score": 47.2,
       "score_breakdown": {
-        "score": 47.3,
+        "score": 47.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -51994,9 +52103,9 @@
         "nettoafkast": 0.018196370967741935,
         "nettoafkast_pct": 1.82
       },
-      "score": 68.8,
+      "score": 68.7,
       "score_breakdown": {
-        "score": 68.8,
+        "score": 68.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -52441,7 +52550,7 @@
         },
         "mispricing_percentile": 17,
         "nettoafkast_percentile": 45,
-        "motivation_percentile": 14,
+        "motivation_percentile": 13,
         "kvalitet_percentile": 36,
         "motivation_detail": {
           "score": 39.9,
@@ -52662,9 +52771,9 @@
         "motivation_percentile": 10,
         "kvalitet_percentile": 28,
         "motivation_detail": {
-          "score": 34.9,
+          "score": 35.8,
           "liggetid_dage": 87,
-          "liggetid_percentile": 22,
+          "liggetid_percentile": 24,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -53203,7 +53312,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 42,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 18,
         "kvalitet_percentile": 52,
         "motivation_detail": {
@@ -53302,9 +53411,9 @@
         "nettoafkast": 0.004695210727969349,
         "nettoafkast_pct": 0.47
       },
-      "score": 57.8,
+      "score": 57.7,
       "score_breakdown": {
-        "score": 57.8,
+        "score": 57.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -54188,9 +54297,9 @@
         "motivation_percentile": 10,
         "kvalitet_percentile": 27,
         "motivation_detail": {
-          "score": 35.7,
+          "score": 36.5,
           "liggetid_dage": 90,
-          "liggetid_percentile": 25,
+          "liggetid_percentile": 27,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -54283,9 +54392,9 @@
         "nettoafkast": 0.009828109452736319,
         "nettoafkast_pct": 0.98
       },
-      "score": 62.6,
+      "score": 62.5,
       "score_breakdown": {
-        "score": 62.6,
+        "score": 62.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -54294,8 +54403,8 @@
         },
         "mispricing_percentile": 64,
         "nettoafkast_percentile": 77,
-        "motivation_percentile": 39,
-        "kvalitet_percentile": 58,
+        "motivation_percentile": 40,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 48.7,
           "liggetid_dage": 90,
@@ -54512,7 +54621,7 @@
         },
         "mispricing_percentile": 65,
         "nettoafkast_percentile": 73,
-        "motivation_percentile": 39,
+        "motivation_percentile": 40,
         "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 48.7,
@@ -54839,7 +54948,7 @@
         },
         "mispricing_percentile": 79,
         "nettoafkast_percentile": 64,
-        "motivation_percentile": 75,
+        "motivation_percentile": 74,
         "kvalitet_percentile": 36,
         "motivation_detail": {
           "score": 66.2,
@@ -55264,9 +55373,9 @@
         "nettoafkast": 0.00805821107430194,
         "nettoafkast_pct": 0.81
       },
-      "score": 59.4,
+      "score": 59.3,
       "score_breakdown": {
-        "score": 59.4,
+        "score": 59.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -55373,9 +55482,9 @@
         "nettoafkast": 0.012858727378867485,
         "nettoafkast_pct": 1.29
       },
-      "score": 79.8,
+      "score": 79.7,
       "score_breakdown": {
-        "score": 79.8,
+        "score": 79.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -56027,9 +56136,9 @@
         "nettoafkast": -0.0076301290054099045,
         "nettoafkast_pct": -0.76
       },
-      "score": 22.2,
+      "score": 22.4,
       "score_breakdown": {
-        "score": 22.2,
+        "score": 22.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -56038,12 +56147,12 @@
         },
         "mispricing_percentile": 36,
         "nettoafkast_percentile": 4,
-        "motivation_percentile": 10,
+        "motivation_percentile": 11,
         "kvalitet_percentile": 46,
         "motivation_detail": {
-          "score": 36.5,
+          "score": 37.3,
           "liggetid_dage": 93,
-          "liggetid_percentile": 28,
+          "liggetid_percentile": 29,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -56366,7 +56475,7 @@
         "mispricing_percentile": 76,
         "nettoafkast_percentile": 17,
         "motivation_percentile": 46,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 50.7,
           "liggetid_dage": 94,
@@ -56572,9 +56681,9 @@
         "nettoafkast": 0.0278480198019802,
         "nettoafkast_pct": 2.78
       },
-      "score": 82.5,
+      "score": 82.4,
       "score_breakdown": {
-        "score": 82.5,
+        "score": 82.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -56899,9 +57008,9 @@
         "nettoafkast": -0.005587832250443001,
         "nettoafkast_pct": -0.56
       },
-      "score": 40.7,
+      "score": 41.0,
       "score_breakdown": {
-        "score": 40.7,
+        "score": 41.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -56910,12 +57019,12 @@
         },
         "mispricing_percentile": 57,
         "nettoafkast_percentile": 10,
-        "motivation_percentile": 59,
+        "motivation_percentile": 61,
         "kvalitet_percentile": 30,
         "motivation_detail": {
-          "score": 55.7,
+          "score": 56.5,
           "liggetid_dage": 94,
-          "liggetid_percentile": 30,
+          "liggetid_percentile": 32,
           "prisnedslag_pct": 3,
           "price_cut_count": 1,
           "was_relisted": true,
@@ -57226,9 +57335,9 @@
         "nettoafkast": 0.00416994301994302,
         "nettoafkast_pct": 0.42
       },
-      "score": 53.9,
+      "score": 53.8,
       "score_breakdown": {
-        "score": 53.9,
+        "score": 53.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -57674,7 +57783,7 @@
         "mispricing_percentile": 86,
         "nettoafkast_percentile": 22,
         "motivation_percentile": 30,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 46.0,
           "liggetid_dage": 96,
@@ -57782,7 +57891,7 @@
         },
         "mispricing_percentile": 32,
         "nettoafkast_percentile": 58,
-        "motivation_percentile": 25,
+        "motivation_percentile": 26,
         "kvalitet_percentile": 55,
         "motivation_detail": {
           "score": 44.6,
@@ -57880,9 +57989,9 @@
         "nettoafkast": 0.002922508591065292,
         "nettoafkast_pct": 0.29
       },
-      "score": 58.5,
+      "score": 58.4,
       "score_breakdown": {
-        "score": 58.5,
+        "score": 58.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -58165,9 +58274,9 @@
         "nettoafkast": 0.008769905213270143,
         "nettoafkast_pct": 0.88
       },
-      "score": 59.2,
+      "score": 59.1,
       "score_breakdown": {
-        "score": 59.2,
+        "score": 59.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -58274,9 +58383,9 @@
         "nettoafkast": -0.0010608015640273705,
         "nettoafkast_pct": -0.11
       },
-      "score": 62.1,
+      "score": 62.4,
       "score_breakdown": {
-        "score": 62.1,
+        "score": 62.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -58285,12 +58394,12 @@
         },
         "mispricing_percentile": 84,
         "nettoafkast_percentile": 33,
-        "motivation_percentile": 61,
+        "motivation_percentile": 62,
         "kvalitet_percentile": 65,
         "motivation_detail": {
-          "score": 56.4,
+          "score": 57.3,
           "liggetid_dage": 96,
-          "liggetid_percentile": 33,
+          "liggetid_percentile": 35,
           "prisnedslag_pct": 3,
           "price_cut_count": 1,
           "was_relisted": true,
@@ -58492,9 +58601,9 @@
         "nettoafkast": -0.0021714033539276256,
         "nettoafkast_pct": -0.22
       },
-      "score": 33.5,
+      "score": 33.4,
       "score_breakdown": {
-        "score": 33.5,
+        "score": 33.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -58939,7 +59048,7 @@
         },
         "mispricing_percentile": 47,
         "nettoafkast_percentile": 21,
-        "motivation_percentile": 64,
+        "motivation_percentile": 63,
         "kvalitet_percentile": 69,
         "motivation_detail": {
           "score": 58.0,
@@ -59156,7 +59265,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 34,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 23,
         "kvalitet_percentile": 60,
         "motivation_detail": {
@@ -59255,9 +59364,9 @@
         "nettoafkast": 0.00416994301994302,
         "nettoafkast_pct": 0.42
       },
-      "score": 51.7,
+      "score": 51.6,
       "score_breakdown": {
-        "score": 51.7,
+        "score": 51.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -60018,9 +60127,9 @@
         "nettoafkast": 0.008529558011049723,
         "nettoafkast_pct": 0.85
       },
-      "score": 71.8,
+      "score": 71.7,
       "score_breakdown": {
-        "score": 71.8,
+        "score": 71.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -61108,9 +61217,9 @@
         "nettoafkast": -0.002900126103404792,
         "nettoafkast_pct": -0.29
       },
-      "score": 59.6,
+      "score": 59.5,
       "score_breakdown": {
-        "score": 59.6,
+        "score": 59.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -61227,7 +61336,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 23,
-        "nettoafkast_percentile": 30,
+        "nettoafkast_percentile": 29,
         "motivation_percentile": 54,
         "kvalitet_percentile": 58,
         "motivation_detail": {
@@ -61338,7 +61447,7 @@
         "mispricing_percentile": 65,
         "nettoafkast_percentile": 30,
         "motivation_percentile": 55,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 53.9,
           "liggetid_dage": 200,
@@ -61544,9 +61653,9 @@
         "nettoafkast": -0.003014951407924246,
         "nettoafkast_pct": -0.3
       },
-      "score": 48.0,
+      "score": 47.9,
       "score_breakdown": {
-        "score": 48.0,
+        "score": 47.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -62416,9 +62525,9 @@
         "nettoafkast": 0.0012661844484629294,
         "nettoafkast_pct": 0.13
       },
-      "score": 65.8,
+      "score": 65.7,
       "score_breakdown": {
-        "score": 65.8,
+        "score": 65.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -62525,9 +62634,9 @@
         "nettoafkast": -0.006468705434954841,
         "nettoafkast_pct": -0.65
       },
-      "score": 43.4,
+      "score": 43.3,
       "score_breakdown": {
-        "score": 43.4,
+        "score": 43.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -63179,9 +63288,9 @@
         "nettoafkast": -0.006653072196620584,
         "nettoafkast_pct": -0.67
       },
-      "score": 28.4,
+      "score": 28.3,
       "score_breakdown": {
-        "score": 28.4,
+        "score": 28.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -63516,7 +63625,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 46,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 98,
         "kvalitet_percentile": 43,
         "motivation_detail": {
@@ -63844,7 +63953,7 @@
         },
         "mispricing_percentile": 97,
         "nettoafkast_percentile": 71,
-        "motivation_percentile": 73,
+        "motivation_percentile": 72,
         "kvalitet_percentile": 54,
         "motivation_detail": {
           "score": 64.5,
@@ -64227,9 +64336,9 @@
         "nettoafkast": -0.0016649587247366923,
         "nettoafkast_pct": -0.17
       },
-      "score": 49.4,
+      "score": 49.3,
       "score_breakdown": {
-        "score": 49.4,
+        "score": 49.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -64237,9 +64346,9 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 51,
-        "nettoafkast_percentile": 30,
+        "nettoafkast_percentile": 29,
         "motivation_percentile": 71,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 63.7,
           "liggetid_dage": 230,
@@ -64345,9 +64454,9 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 72,
+        "mispricing_percentile": 71,
         "nettoafkast_percentile": 58,
-        "motivation_percentile": 54,
+        "motivation_percentile": 55,
         "kvalitet_percentile": 47,
         "motivation_detail": {
           "score": 53.7,
@@ -64554,9 +64663,9 @@
         "nettoafkast": -0.00490249500998004,
         "nettoafkast_pct": -0.49
       },
-      "score": 44.3,
+      "score": 44.2,
       "score_breakdown": {
-        "score": 44.3,
+        "score": 44.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -64839,9 +64948,9 @@
         "nettoafkast": -0.00490249500998004,
         "nettoafkast_pct": -0.49
       },
-      "score": 56.0,
+      "score": 55.9,
       "score_breakdown": {
-        "score": 56.0,
+        "score": 55.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -64948,9 +65057,9 @@
         "nettoafkast": 0.0001330899435778294,
         "nettoafkast_pct": 0.01
       },
-      "score": 70.4,
+      "score": 70.3,
       "score_breakdown": {
-        "score": 70.4,
+        "score": 70.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -65286,7 +65395,7 @@
         },
         "mispricing_percentile": 23,
         "nettoafkast_percentile": 19,
-        "motivation_percentile": 73,
+        "motivation_percentile": 72,
         "kvalitet_percentile": 63,
         "motivation_detail": {
           "score": 64.5,
@@ -65611,7 +65720,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 20,
+        "mispricing_percentile": 19,
         "nettoafkast_percentile": 47,
         "motivation_percentile": 31,
         "kvalitet_percentile": 64,
@@ -65669,9 +65778,9 @@
         "nettoafkast": 0.015695185185185184,
         "nettoafkast_pct": 1.57
       },
-      "score": 60.4,
+      "score": 60.5,
       "score_breakdown": {
-        "score": 60.4,
+        "score": 60.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -65845,9 +65954,9 @@
         "nettoafkast": 0.018957438016528924,
         "nettoafkast_pct": 1.9
       },
-      "score": 62.6,
+      "score": 62.5,
       "score_breakdown": {
-        "score": 62.6,
+        "score": 62.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -66072,7 +66181,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 11,
+        "mispricing_percentile": 10,
         "nettoafkast_percentile": 7,
         "motivation_percentile": 47,
         "kvalitet_percentile": 70,
@@ -66348,9 +66457,9 @@
         "nettoafkast": 0.011514826498422713,
         "nettoafkast_pct": 1.15
       },
-      "score": 68.2,
+      "score": 68.1,
       "score_breakdown": {
-        "score": 68.2,
+        "score": 68.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -66468,7 +66577,7 @@
         },
         "mispricing_percentile": 70,
         "nettoafkast_percentile": 81,
-        "motivation_percentile": 55,
+        "motivation_percentile": 56,
         "kvalitet_percentile": 50,
         "motivation_detail": {
           "score": 54.1,
@@ -66675,16 +66784,16 @@
         "nettoafkast": 0.006437064676616915,
         "nettoafkast_pct": 0.64
       },
-      "score": 68.1,
+      "score": 68.0,
       "score_breakdown": {
-        "score": 68.1,
+        "score": 68.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 60,
+        "mispricing_percentile": 59,
         "nettoafkast_percentile": 68,
         "motivation_percentile": 93,
         "kvalitet_percentile": 53,
@@ -66742,9 +66851,9 @@
         "nettoafkast": 0.01948613445378151,
         "nettoafkast_pct": 1.95
       },
-      "score": 66.6,
+      "score": 66.5,
       "score_breakdown": {
-        "score": 66.6,
+        "score": 66.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -67039,7 +67148,7 @@
         "mispricing_percentile": 50,
         "nettoafkast_percentile": 43,
         "motivation_percentile": 93,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 78.9,
           "liggetid_dage": 223,
@@ -67136,9 +67245,9 @@
         "nettoafkast": 0.011141925465838509,
         "nettoafkast_pct": 1.11
       },
-      "score": 71.3,
+      "score": 71.2,
       "score_breakdown": {
-        "score": 71.3,
+        "score": 71.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -67245,9 +67354,9 @@
         "nettoafkast": 0.001045729537366548,
         "nettoafkast_pct": 0.1
       },
-      "score": 54.9,
+      "score": 54.8,
       "score_breakdown": {
-        "score": 54.9,
+        "score": 54.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -68128,7 +68237,7 @@
         },
         "mispricing_percentile": 59,
         "nettoafkast_percentile": 47,
-        "motivation_percentile": 83,
+        "motivation_percentile": 82,
         "kvalitet_percentile": 71,
         "motivation_detail": {
           "score": 71.2,
@@ -68662,9 +68771,9 @@
         "nettoafkast": -0.0010383905013192612,
         "nettoafkast_pct": -0.1
       },
-      "score": 55.2,
+      "score": 55.1,
       "score_breakdown": {
-        "score": 55.2,
+        "score": 55.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -69098,9 +69207,9 @@
         "nettoafkast": 0.009891494845360825,
         "nettoafkast_pct": 0.99
       },
-      "score": 69.3,
+      "score": 69.2,
       "score_breakdown": {
-        "score": 69.3,
+        "score": 69.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -69643,9 +69752,9 @@
         "nettoafkast": 0.0058831993228946255,
         "nettoafkast_pct": 0.59
       },
-      "score": 61.4,
+      "score": 61.3,
       "score_breakdown": {
-        "score": 61.4,
+        "score": 61.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -69752,9 +69861,9 @@
         "nettoafkast": 0.01719207108680793,
         "nettoafkast_pct": 1.72
       },
-      "score": 80.0,
+      "score": 79.9,
       "score_breakdown": {
-        "score": 80.0,
+        "score": 79.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -69861,9 +69970,9 @@
         "nettoafkast": 0.006304978354978355,
         "nettoafkast_pct": 0.63
       },
-      "score": 67.3,
+      "score": 67.2,
       "score_breakdown": {
-        "score": 67.3,
+        "score": 67.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -70515,9 +70624,9 @@
         "nettoafkast": -0.0010985564304461942,
         "nettoafkast_pct": -0.11
       },
-      "score": 42.7,
+      "score": 42.6,
       "score_breakdown": {
-        "score": 42.7,
+        "score": 42.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -70624,9 +70733,9 @@
         "nettoafkast": 0.0026886363636363635,
         "nettoafkast_pct": 0.27
       },
-      "score": 56.4,
+      "score": 56.3,
       "score_breakdown": {
-        "score": 56.4,
+        "score": 56.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -70733,9 +70842,9 @@
         "nettoafkast": 0.006304978354978355,
         "nettoafkast_pct": 0.63
       },
-      "score": 65.8,
+      "score": 65.7,
       "score_breakdown": {
-        "score": 65.8,
+        "score": 65.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -70842,9 +70951,9 @@
         "nettoafkast": 0.0010325545171339563,
         "nettoafkast_pct": 0.1
       },
-      "score": 55.4,
+      "score": 55.3,
       "score_breakdown": {
-        "score": 55.4,
+        "score": 55.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -71072,7 +71181,7 @@
         "mispricing_percentile": 67,
         "nettoafkast_percentile": 30,
         "motivation_percentile": 94,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 79.8,
           "liggetid_dage": 251,
@@ -71169,9 +71278,9 @@
         "nettoafkast": 0.009891494845360825,
         "nettoafkast_pct": 0.99
       },
-      "score": 63.6,
+      "score": 63.5,
       "score_breakdown": {
-        "score": 63.6,
+        "score": 63.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -72829,9 +72938,9 @@
         "nettoafkast": 0.005158333333333333,
         "nettoafkast_pct": 0.52
       },
-      "score": 58.2,
+      "score": 58.1,
       "score_breakdown": {
-        "score": 58.2,
+        "score": 58.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -73056,7 +73165,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 18,
+        "mispricing_percentile": 17,
         "nettoafkast_percentile": 25,
         "motivation_percentile": 54,
         "kvalitet_percentile": 74,
@@ -73265,9 +73374,9 @@
         "nettoafkast": 0.009079483358171882,
         "nettoafkast_pct": 0.91
       },
-      "score": 82.9,
+      "score": 82.8,
       "score_breakdown": {
-        "score": 82.9,
+        "score": 82.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -73810,9 +73919,9 @@
         "nettoafkast": -0.00047688901190146693,
         "nettoafkast_pct": -0.05
       },
-      "score": 57.5,
+      "score": 57.4,
       "score_breakdown": {
-        "score": 57.5,
+        "score": 57.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -73821,7 +73930,7 @@
         },
         "mispricing_percentile": 67,
         "nettoafkast_percentile": 36,
-        "motivation_percentile": 62,
+        "motivation_percentile": 61,
         "kvalitet_percentile": 74,
         "motivation_detail": {
           "score": 56.9,
@@ -73919,9 +74028,9 @@
         "nettoafkast": -0.00047688901190146693,
         "nettoafkast_pct": -0.05
       },
-      "score": 51.6,
+      "score": 51.5,
       "score_breakdown": {
-        "score": 51.6,
+        "score": 51.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -73930,7 +74039,7 @@
         },
         "mispricing_percentile": 52,
         "nettoafkast_percentile": 36,
-        "motivation_percentile": 62,
+        "motivation_percentile": 61,
         "kvalitet_percentile": 74,
         "motivation_detail": {
           "score": 56.9,
@@ -74682,9 +74791,9 @@
         "nettoafkast": 0.004806573705179283,
         "nettoafkast_pct": 0.48
       },
-      "score": 63.8,
+      "score": 63.7,
       "score_breakdown": {
-        "score": 63.8,
+        "score": 63.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -74967,9 +75076,9 @@
         "nettoafkast": 0.0019317275747508305,
         "nettoafkast_pct": 0.19
       },
-      "score": 61.4,
+      "score": 61.3,
       "score_breakdown": {
-        "score": 61.4,
+        "score": 61.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -75076,9 +75185,9 @@
         "nettoafkast": 0.014430874147551146,
         "nettoafkast_pct": 1.44
       },
-      "score": 83.5,
+      "score": 83.6,
       "score_breakdown": {
-        "score": 83.5,
+        "score": 83.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -75185,9 +75294,9 @@
         "nettoafkast": 0.005524688796680498,
         "nettoafkast_pct": 0.55
       },
-      "score": 71.5,
+      "score": 71.4,
       "score_breakdown": {
-        "score": 71.5,
+        "score": 71.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -75906,16 +76015,16 @@
         "nettoafkast": -0.0009285939968404423,
         "nettoafkast_pct": -0.09
       },
-      "score": 32.5,
+      "score": 32.4,
       "score_breakdown": {
-        "score": 32.5,
+        "score": 32.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 35,
+        "mispricing_percentile": 34,
         "nettoafkast_percentile": 34,
         "motivation_percentile": 27,
         "kvalitet_percentile": 29,
@@ -76342,9 +76451,9 @@
         "nettoafkast": 0.007700496414782129,
         "nettoafkast_pct": 0.77
       },
-      "score": 72.3,
+      "score": 72.2,
       "score_breakdown": {
-        "score": 72.3,
+        "score": 72.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -76787,7 +76896,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 61,
+        "mispricing_percentile": 60,
         "nettoafkast_percentile": 47,
         "motivation_percentile": 85,
         "kvalitet_percentile": 47,
@@ -77114,7 +77223,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 86,
+        "mispricing_percentile": 85,
         "nettoafkast_percentile": 40,
         "motivation_percentile": 50,
         "kvalitet_percentile": 33,
@@ -77214,9 +77323,9 @@
         "nettoafkast": 0.002091035856573705,
         "nettoafkast_pct": 0.21
       },
-      "score": 62.3,
+      "score": 62.2,
       "score_breakdown": {
-        "score": 62.3,
+        "score": 62.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -77443,7 +77552,7 @@
         },
         "mispricing_percentile": 5,
         "nettoafkast_percentile": 9,
-        "motivation_percentile": 55,
+        "motivation_percentile": 56,
         "kvalitet_percentile": 32,
         "motivation_detail": {
           "score": 54.1,
@@ -77759,9 +77868,9 @@
         "nettoafkast": 0.004455324074074074,
         "nettoafkast_pct": 0.45
       },
-      "score": 71.2,
+      "score": 71.1,
       "score_breakdown": {
-        "score": 71.2,
+        "score": 71.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -77868,9 +77977,9 @@
         "nettoafkast": 0.003333765672287073,
         "nettoafkast_pct": 0.33
       },
-      "score": 67.8,
+      "score": 67.7,
       "score_breakdown": {
-        "score": 67.8,
+        "score": 67.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -78480,9 +78589,9 @@
         "nettoafkast": 0.0029987304274227676,
         "nettoafkast_pct": 0.3
       },
-      "score": 58.6,
+      "score": 58.5,
       "score_breakdown": {
-        "score": 58.6,
+        "score": 58.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -78492,7 +78601,7 @@
         "mispricing_percentile": 50,
         "nettoafkast_percentile": 55,
         "motivation_percentile": 81,
-        "kvalitet_percentile": 57,
+        "kvalitet_percentile": 58,
         "motivation_detail": {
           "score": 70.5,
           "liggetid_dage": 683,
@@ -79989,9 +80098,9 @@
         "nettoafkast": -0.00266131221719457,
         "nettoafkast_pct": -0.27
       },
-      "score": 37.1,
+      "score": 37.0,
       "score_breakdown": {
-        "score": 37.1,
+        "score": 37.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -81188,9 +81297,9 @@
         "nettoafkast": -0.0017599706744868035,
         "nettoafkast_pct": -0.18
       },
-      "score": 39.4,
+      "score": 39.3,
       "score_breakdown": {
-        "score": 39.4,
+        "score": 39.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -81624,9 +81733,9 @@
         "nettoafkast": -0.003085218508997429,
         "nettoafkast_pct": -0.31
       },
-      "score": 46.7,
+      "score": 46.6,
       "score_breakdown": {
-        "score": 46.7,
+        "score": 46.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -81852,7 +81961,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 71,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 19,
         "kvalitet_percentile": 35,
         "motivation_detail": {
@@ -82060,9 +82169,9 @@
         "nettoafkast": 0.011753973509933775,
         "nettoafkast_pct": 1.18
       },
-      "score": 70.2,
+      "score": 70.1,
       "score_breakdown": {
-        "score": 70.2,
+        "score": 70.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -82932,9 +83041,9 @@
         "nettoafkast": -0.003344125,
         "nettoafkast_pct": -0.33
       },
-      "score": 40.0,
+      "score": 39.9,
       "score_breakdown": {
-        "score": 40.0,
+        "score": 39.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -83259,9 +83368,9 @@
         "nettoafkast": -0.006406239600665557,
         "nettoafkast_pct": -0.64
       },
-      "score": 34.7,
+      "score": 34.6,
       "score_breakdown": {
-        "score": 34.7,
+        "score": 34.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -84033,7 +84142,7 @@
         },
         "mispricing_percentile": 23,
         "nettoafkast_percentile": 4,
-        "motivation_percentile": 83,
+        "motivation_percentile": 82,
         "kvalitet_percentile": 73,
         "motivation_detail": {
           "score": 71.2,
@@ -84240,9 +84349,9 @@
         "nettoafkast": -0.004379490022172949,
         "nettoafkast_pct": -0.44
       },
-      "score": 50.3,
+      "score": 50.2,
       "score_breakdown": {
-        "score": 50.3,
+        "score": 50.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -84904,7 +85013,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 14,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 25,
         "kvalitet_percentile": 31,
         "motivation_detail": {
@@ -85122,7 +85231,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 12,
-        "nettoafkast_percentile": 69,
+        "nettoafkast_percentile": 68,
         "motivation_percentile": 29,
         "kvalitet_percentile": 56,
         "motivation_detail": {
@@ -85221,9 +85330,9 @@
         "nettoafkast": -0.00288753280839895,
         "nettoafkast_pct": -0.29
       },
-      "score": 17.3,
+      "score": 17.2,
       "score_breakdown": {
-        "score": 17.3,
+        "score": 17.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -85548,9 +85657,9 @@
         "nettoafkast": -0.0033669576059850376,
         "nettoafkast_pct": -0.34
       },
-      "score": 47.3,
+      "score": 47.2,
       "score_breakdown": {
-        "score": 47.3,
+        "score": 47.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -85625,7 +85734,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 50,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 36,
         "kvalitet_percentile": 69,
         "motivation_detail": {
@@ -85942,9 +86051,9 @@
         "nettoafkast": 0.002091035856573705,
         "nettoafkast_pct": 0.21
       },
-      "score": 63.1,
+      "score": 63.0,
       "score_breakdown": {
-        "score": 63.1,
+        "score": 63.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -86269,9 +86378,9 @@
         "nettoafkast": 0.0005332740213523132,
         "nettoafkast_pct": 0.05
       },
-      "score": 49.9,
+      "score": 49.8,
       "score_breakdown": {
-        "score": 49.9,
+        "score": 49.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -87426,9 +87535,9 @@
         "nettoafkast": -0.005189920159680639,
         "nettoafkast_pct": -0.52
       },
-      "score": 34.7,
+      "score": 34.6,
       "score_breakdown": {
-        "score": 34.7,
+        "score": 34.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -87535,9 +87644,9 @@
         "nettoafkast": 0.011753973509933775,
         "nettoafkast_pct": 1.18
       },
-      "score": 78.4,
+      "score": 78.3,
       "score_breakdown": {
-        "score": 78.4,
+        "score": 78.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -88157,7 +88266,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 55,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 76,
         "kvalitet_percentile": 71,
         "motivation_detail": {
@@ -88266,7 +88375,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 49,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 77,
         "kvalitet_percentile": 56,
         "motivation_detail": {
@@ -88474,9 +88583,9 @@
         "nettoafkast": 0.01024751552795031,
         "nettoafkast_pct": 1.02
       },
-      "score": 79.2,
+      "score": 79.1,
       "score_breakdown": {
-        "score": 79.2,
+        "score": 79.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -88811,7 +88920,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 80,
-        "nettoafkast_percentile": 80,
+        "nettoafkast_percentile": 79,
         "motivation_percentile": 66,
         "kvalitet_percentile": 39,
         "motivation_detail": {
@@ -89019,9 +89128,9 @@
         "nettoafkast": 0.03568881578947369,
         "nettoafkast_pct": 3.57
       },
-      "score": 87.0,
+      "score": 87.1,
       "score_breakdown": {
-        "score": 87.0,
+        "score": 87.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -90679,9 +90788,9 @@
         "nettoafkast": 0.0024101328903654486,
         "nettoafkast_pct": 0.24
       },
-      "score": 58.3,
+      "score": 58.2,
       "score_breakdown": {
-        "score": 58.3,
+        "score": 58.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -91016,7 +91125,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 86,
-        "nettoafkast_percentile": 38,
+        "nettoafkast_percentile": 37,
         "motivation_percentile": 76,
         "kvalitet_percentile": 73,
         "motivation_detail": {
@@ -91442,9 +91551,9 @@
         "nettoafkast": -0.003542015968063872,
         "nettoafkast_pct": -0.35
       },
-      "score": 58.4,
+      "score": 58.3,
       "score_breakdown": {
-        "score": 58.4,
+        "score": 58.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -92105,7 +92214,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 68,
+        "mispricing_percentile": 67,
         "nettoafkast_percentile": 33,
         "motivation_percentile": 86,
         "kvalitet_percentile": 64,
@@ -92423,9 +92532,9 @@
         "nettoafkast": 0.001266717791411043,
         "nettoafkast_pct": 0.13
       },
-      "score": 74.9,
+      "score": 74.8,
       "score_breakdown": {
-        "score": 74.9,
+        "score": 74.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -92750,9 +92859,9 @@
         "nettoafkast": 0.017221523178807947,
         "nettoafkast_pct": 1.72
       },
-      "score": 86.4,
+      "score": 86.5,
       "score_breakdown": {
-        "score": 86.4,
+        "score": 86.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -92968,9 +93077,9 @@
         "nettoafkast": -0.001964906103286385,
         "nettoafkast_pct": -0.2
       },
-      "score": 17.3,
+      "score": 17.2,
       "score_breakdown": {
-        "score": 17.3,
+        "score": 17.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -93295,9 +93404,9 @@
         "nettoafkast": 0.0014811526479750778,
         "nettoafkast_pct": 0.15
       },
-      "score": 43.7,
+      "score": 43.6,
       "score_breakdown": {
-        "score": 43.7,
+        "score": 43.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -94167,9 +94276,9 @@
         "nettoafkast": 0.007012826086956522,
         "nettoafkast_pct": 0.7
       },
-      "score": 68.4,
+      "score": 68.3,
       "score_breakdown": {
-        "score": 68.4,
+        "score": 68.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -94276,9 +94385,9 @@
         "nettoafkast": 0.009828109452736319,
         "nettoafkast_pct": 0.98
       },
-      "score": 58.7,
+      "score": 58.6,
       "score_breakdown": {
-        "score": 58.7,
+        "score": 58.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -94603,9 +94712,9 @@
         "nettoafkast": 0.006928354978354978,
         "nettoafkast_pct": 0.69
       },
-      "score": 50.9,
+      "score": 50.8,
       "score_breakdown": {
-        "score": 50.9,
+        "score": 50.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -94712,9 +94821,9 @@
         "nettoafkast": 0.005423123003194888,
         "nettoafkast_pct": 0.54
       },
-      "score": 62.6,
+      "score": 62.5,
       "score_breakdown": {
-        "score": 62.6,
+        "score": 62.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -94723,7 +94832,7 @@
         },
         "mispricing_percentile": 63,
         "nettoafkast_percentile": 64,
-        "motivation_percentile": 62,
+        "motivation_percentile": 61,
         "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 56.9,
@@ -94930,9 +95039,9 @@
         "nettoafkast": 0.008769905213270143,
         "nettoafkast_pct": 0.88
       },
-      "score": 63.8,
+      "score": 63.7,
       "score_breakdown": {
-        "score": 63.8,
+        "score": 63.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -95148,9 +95257,9 @@
         "nettoafkast": 0.010997120418848167,
         "nettoafkast_pct": 1.1
       },
-      "score": 70.0,
+      "score": 69.9,
       "score_breakdown": {
-        "score": 70.0,
+        "score": 69.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -95366,9 +95475,9 @@
         "nettoafkast": -0.005110788757932911,
         "nettoafkast_pct": -0.51
       },
-      "score": 16.7,
+      "score": 16.6,
       "score_breakdown": {
-        "score": 16.7,
+        "score": 16.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -95475,9 +95584,9 @@
         "nettoafkast": -0.0008898860398860399,
         "nettoafkast_pct": -0.09
       },
-      "score": 38.4,
+      "score": 38.3,
       "score_breakdown": {
-        "score": 38.4,
+        "score": 38.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -96196,9 +96305,9 @@
         "nettoafkast": 0.04924469696969697,
         "nettoafkast_pct": 4.92
       },
-      "score": 87.5,
+      "score": 87.6,
       "score_breakdown": {
-        "score": 87.5,
+        "score": 87.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -97068,9 +97177,9 @@
         "nettoafkast": 0.007744162940884252,
         "nettoafkast_pct": 0.77
       },
-      "score": 57.4,
+      "score": 57.3,
       "score_breakdown": {
-        "score": 57.4,
+        "score": 57.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -97188,7 +97297,7 @@
         },
         "mispricing_percentile": 27,
         "nettoafkast_percentile": 50,
-        "motivation_percentile": 25,
+        "motivation_percentile": 26,
         "kvalitet_percentile": 62,
         "motivation_detail": {
           "score": 44.6,
@@ -97513,7 +97622,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 84,
+        "mispricing_percentile": 83,
         "nettoafkast_percentile": 86,
         "motivation_percentile": 28,
         "kvalitet_percentile": 55,
@@ -97625,7 +97734,7 @@
         "mispricing_percentile": 98,
         "nettoafkast_percentile": 72,
         "motivation_percentile": 63,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 57.7,
           "liggetid_dage": 164,
@@ -97722,16 +97831,16 @@
         "nettoafkast": 0.0187272030651341,
         "nettoafkast_pct": 1.87
       },
-      "score": 80.8,
+      "score": 80.7,
       "score_breakdown": {
-        "score": 80.8,
+        "score": 80.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 84,
+        "mispricing_percentile": 83,
         "nettoafkast_percentile": 92,
         "motivation_percentile": 76,
         "kvalitet_percentile": 45,
@@ -98267,9 +98376,9 @@
         "nettoafkast": 0.005141341991341991,
         "nettoafkast_pct": 0.51
       },
-      "score": 67.2,
+      "score": 67.1,
       "score_breakdown": {
-        "score": 67.2,
+        "score": 67.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -98812,9 +98921,9 @@
         "nettoafkast": 0.010014640883977901,
         "nettoafkast_pct": 1.0
       },
-      "score": 77.9,
+      "score": 77.8,
       "score_breakdown": {
-        "score": 77.9,
+        "score": 77.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -98822,7 +98931,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 87,
-        "nettoafkast_percentile": 79,
+        "nettoafkast_percentile": 78,
         "motivation_percentile": 84,
         "kvalitet_percentile": 29,
         "motivation_detail": {
@@ -99751,9 +99860,9 @@
         "nettoafkast": 0.002649256505576208,
         "nettoafkast_pct": 0.26
       },
-      "score": 40.9,
+      "score": 40.8,
       "score_breakdown": {
-        "score": 40.9,
+        "score": 40.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -99860,9 +99969,9 @@
         "nettoafkast": 0.005507733097657976,
         "nettoafkast_pct": 0.55
       },
-      "score": 68.7,
+      "score": 68.6,
       "score_breakdown": {
-        "score": 68.7,
+        "score": 68.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -100950,9 +101059,9 @@
         "nettoafkast": 0.0278480198019802,
         "nettoafkast_pct": 2.78
       },
-      "score": 86.3,
+      "score": 86.2,
       "score_breakdown": {
-        "score": 86.3,
+        "score": 86.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -100961,7 +101070,7 @@
         },
         "mispricing_percentile": 89,
         "nettoafkast_percentile": 96,
-        "motivation_percentile": 90,
+        "motivation_percentile": 89,
         "kvalitet_percentile": 41,
         "motivation_detail": {
           "score": 75.9,
@@ -101069,7 +101178,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 43,
-        "nettoafkast_percentile": 79,
+        "nettoafkast_percentile": 78,
         "motivation_percentile": 54,
         "kvalitet_percentile": 55,
         "motivation_detail": {
@@ -101277,9 +101386,9 @@
         "nettoafkast": 0.015316723549488055,
         "nettoafkast_pct": 1.53
       },
-      "score": 69.6,
+      "score": 69.5,
       "score_breakdown": {
-        "score": 69.6,
+        "score": 69.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -101288,7 +101397,7 @@
         },
         "mispricing_percentile": 66,
         "nettoafkast_percentile": 89,
-        "motivation_percentile": 55,
+        "motivation_percentile": 56,
         "kvalitet_percentile": 55,
         "motivation_detail": {
           "score": 54.1,
@@ -101397,7 +101506,7 @@
         },
         "mispricing_percentile": 69,
         "nettoafkast_percentile": 50,
-        "motivation_percentile": 55,
+        "motivation_percentile": 56,
         "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 54.1,
@@ -101495,9 +101604,9 @@
         "nettoafkast": 0.015411986301369864,
         "nettoafkast_pct": 1.54
       },
-      "score": 78.3,
+      "score": 78.2,
       "score_breakdown": {
-        "score": 78.3,
+        "score": 78.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -101506,7 +101615,7 @@
         },
         "mispricing_percentile": 79,
         "nettoafkast_percentile": 89,
-        "motivation_percentile": 73,
+        "motivation_percentile": 72,
         "kvalitet_percentile": 55,
         "motivation_detail": {
           "score": 64.5,
@@ -102149,9 +102258,9 @@
         "nettoafkast": 0.012764414135151891,
         "nettoafkast_pct": 1.28
       },
-      "score": 66.2,
+      "score": 66.1,
       "score_breakdown": {
-        "score": 66.2,
+        "score": 66.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -102269,7 +102378,7 @@
         },
         "mispricing_percentile": 76,
         "nettoafkast_percentile": 43,
-        "motivation_percentile": 75,
+        "motivation_percentile": 74,
         "kvalitet_percentile": 67,
         "motivation_detail": {
           "score": 66.2,
@@ -102543,9 +102652,9 @@
         "nettoafkast": 0.010014640883977901,
         "nettoafkast_pct": 1.0
       },
-      "score": 59.6,
+      "score": 59.5,
       "score_breakdown": {
-        "score": 59.6,
+        "score": 59.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -102553,7 +102662,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 50,
-        "nettoafkast_percentile": 79,
+        "nettoafkast_percentile": 78,
         "motivation_percentile": 62,
         "kvalitet_percentile": 36,
         "motivation_detail": {
@@ -102879,7 +102988,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 96,
+        "mispricing_percentile": 97,
         "nettoafkast_percentile": 94,
         "motivation_percentile": 89,
         "kvalitet_percentile": 41,
@@ -102990,7 +103099,7 @@
         },
         "mispricing_percentile": 50,
         "nettoafkast_percentile": 81,
-        "motivation_percentile": 64,
+        "motivation_percentile": 63,
         "kvalitet_percentile": 55,
         "motivation_detail": {
           "score": 58.0,
@@ -103088,9 +103197,9 @@
         "nettoafkast": 0.0015039518900343643,
         "nettoafkast_pct": 0.15
       },
-      "score": 63.7,
+      "score": 63.6,
       "score_breakdown": {
-        "score": 63.7,
+        "score": 63.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -103197,9 +103306,9 @@
         "nettoafkast": 0.0015039518900343643,
         "nettoafkast_pct": 0.15
       },
-      "score": 67.4,
+      "score": 67.3,
       "score_breakdown": {
-        "score": 67.4,
+        "score": 67.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -103928,7 +104037,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 15,
-        "nettoafkast_percentile": 30,
+        "nettoafkast_percentile": 29,
         "motivation_percentile": 81,
         "kvalitet_percentile": 30,
         "motivation_detail": {
@@ -104245,9 +104354,9 @@
         "nettoafkast": 0.021744957983193276,
         "nettoafkast_pct": 2.17
       },
-      "score": 77.4,
+      "score": 77.3,
       "score_breakdown": {
-        "score": 77.4,
+        "score": 77.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -104354,9 +104463,9 @@
         "nettoafkast": 0.014434236615994713,
         "nettoafkast_pct": 1.44
       },
-      "score": 63.3,
+      "score": 63.2,
       "score_breakdown": {
-        "score": 63.3,
+        "score": 63.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -105226,9 +105335,9 @@
         "nettoafkast": 0.001038704318936877,
         "nettoafkast_pct": 0.1
       },
-      "score": 44.8,
+      "score": 44.7,
       "score_breakdown": {
-        "score": 44.8,
+        "score": 44.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -105335,9 +105444,9 @@
         "nettoafkast": -0.00437083582685019,
         "nettoafkast_pct": -0.44
       },
-      "score": 29.0,
+      "score": 28.9,
       "score_breakdown": {
-        "score": 29.0,
+        "score": 28.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -105780,7 +105889,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 93,
+        "mispricing_percentile": 92,
         "nettoafkast_percentile": 90,
         "motivation_percentile": 80,
         "kvalitet_percentile": 30,
@@ -105989,9 +106098,9 @@
         "nettoafkast": -0.0008898860398860399,
         "nettoafkast_pct": -0.09
       },
-      "score": 46.5,
+      "score": 46.4,
       "score_breakdown": {
-        "score": 46.5,
+        "score": 46.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -107079,9 +107188,9 @@
         "nettoafkast": 0.013129874213836478,
         "nettoafkast_pct": 1.31
       },
-      "score": 74.9,
+      "score": 74.8,
       "score_breakdown": {
-        "score": 74.9,
+        "score": 74.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -107090,7 +107199,7 @@
         },
         "mispricing_percentile": 64,
         "nettoafkast_percentile": 85,
-        "motivation_percentile": 83,
+        "motivation_percentile": 82,
         "kvalitet_percentile": 72,
         "motivation_detail": {
           "score": 71.2,
@@ -108496,9 +108605,9 @@
         "nettoafkast": -0.000403099730458221,
         "nettoafkast_pct": -0.04
       },
-      "score": 33.5,
+      "score": 33.4,
       "score_breakdown": {
-        "score": 33.5,
+        "score": 33.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -109268,7 +109377,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 61,
+        "mispricing_percentile": 60,
         "nettoafkast_percentile": 41,
         "motivation_percentile": 42,
         "kvalitet_percentile": 66,
@@ -109695,9 +109804,9 @@
         "nettoafkast": 0.004662332695984704,
         "nettoafkast_pct": 0.47
       },
-      "score": 65.4,
+      "score": 65.3,
       "score_breakdown": {
-        "score": 65.4,
+        "score": 65.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -110141,7 +110250,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 52,
-        "nettoafkast_percentile": 58,
+        "nettoafkast_percentile": 57,
         "motivation_percentile": 71,
         "kvalitet_percentile": 72,
         "motivation_detail": {
@@ -110458,9 +110567,9 @@
         "nettoafkast": -0.0013081047381546134,
         "nettoafkast_pct": -0.13
       },
-      "score": 53.2,
+      "score": 53.1,
       "score_breakdown": {
-        "score": 53.2,
+        "score": 53.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -111221,9 +111330,9 @@
         "nettoafkast": 0.00347135231316726,
         "nettoafkast_pct": 0.35
       },
-      "score": 71.4,
+      "score": 71.3,
       "score_breakdown": {
-        "score": 71.4,
+        "score": 71.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -111548,9 +111657,9 @@
         "nettoafkast": 0.00347135231316726,
         "nettoafkast_pct": 0.35
       },
-      "score": 59.7,
+      "score": 59.6,
       "score_breakdown": {
-        "score": 59.7,
+        "score": 59.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -111766,9 +111875,9 @@
         "nettoafkast": 0.007807466063348417,
         "nettoafkast_pct": 0.78
       },
-      "score": 79.1,
+      "score": 79.0,
       "score_breakdown": {
-        "score": 79.1,
+        "score": 79.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -111875,9 +111984,9 @@
         "nettoafkast": 0.0137453216374269,
         "nettoafkast_pct": 1.37
       },
-      "score": 74.0,
+      "score": 73.9,
       "score_breakdown": {
-        "score": 74.0,
+        "score": 73.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -112420,9 +112529,9 @@
         "nettoafkast": 0.0031647469458987785,
         "nettoafkast_pct": 0.32
       },
-      "score": 54.7,
+      "score": 54.6,
       "score_breakdown": {
-        "score": 54.7,
+        "score": 54.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -112529,9 +112638,9 @@
         "nettoafkast": -0.003542015968063872,
         "nettoafkast_pct": -0.35
       },
-      "score": 37.6,
+      "score": 37.5,
       "score_breakdown": {
-        "score": 37.6,
+        "score": 37.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -112856,9 +112965,9 @@
         "nettoafkast": 0.010935770234986946,
         "nettoafkast_pct": 1.09
       },
-      "score": 81.5,
+      "score": 81.4,
       "score_breakdown": {
-        "score": 81.5,
+        "score": 81.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -113846,7 +113955,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 86,
+        "mispricing_percentile": 85,
         "nettoafkast_percentile": 82,
         "motivation_percentile": 87,
         "kvalitet_percentile": 37,
@@ -113946,9 +114055,9 @@
         "nettoafkast": 0.019329432624113477,
         "nettoafkast_pct": 1.93
       },
-      "score": 83.1,
+      "score": 83.0,
       "score_breakdown": {
-        "score": 83.1,
+        "score": 83.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -114164,9 +114273,9 @@
         "nettoafkast": 0.0031374564459930314,
         "nettoafkast_pct": 0.31
       },
-      "score": 45.2,
+      "score": 45.1,
       "score_breakdown": {
-        "score": 45.2,
+        "score": 45.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -114382,9 +114491,9 @@
         "nettoafkast": 0.020378754578754578,
         "nettoafkast_pct": 2.04
       },
-      "score": 77.9,
+      "score": 77.8,
       "score_breakdown": {
-        "score": 77.9,
+        "score": 77.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -114491,9 +114600,9 @@
         "nettoafkast": 0.0024101328903654486,
         "nettoafkast_pct": 0.24
       },
-      "score": 44.4,
+      "score": 44.3,
       "score_breakdown": {
-        "score": 44.4,
+        "score": 44.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -114610,7 +114719,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 20,
-        "nettoafkast_percentile": 30,
+        "nettoafkast_percentile": 29,
         "motivation_percentile": 92,
         "kvalitet_percentile": 73,
         "motivation_detail": {
@@ -114927,9 +115036,9 @@
         "nettoafkast": 0.0024101328903654486,
         "nettoafkast_pct": 0.24
       },
-      "score": 52.3,
+      "score": 52.2,
       "score_breakdown": {
-        "score": 52.3,
+        "score": 52.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -116126,9 +116235,9 @@
         "nettoafkast": 0.009828109452736319,
         "nettoafkast_pct": 0.98
       },
-      "score": 77.0,
+      "score": 76.9,
       "score_breakdown": {
-        "score": 77.0,
+        "score": 76.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -116780,9 +116889,9 @@
         "nettoafkast": 0.019329432624113477,
         "nettoafkast_pct": 1.93
       },
-      "score": 85.9,
+      "score": 85.8,
       "score_breakdown": {
-        "score": 85.9,
+        "score": 85.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -116889,9 +116998,9 @@
         "nettoafkast": -6.800554016620499e-05,
         "nettoafkast_pct": -0.01
       },
-      "score": 53.9,
+      "score": 53.8,
       "score_breakdown": {
-        "score": 53.9,
+        "score": 53.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -116998,9 +117107,9 @@
         "nettoafkast": 0.0006611436950146628,
         "nettoafkast_pct": 0.07
       },
-      "score": 43.4,
+      "score": 43.3,
       "score_breakdown": {
-        "score": 43.4,
+        "score": 43.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -117543,9 +117652,9 @@
         "nettoafkast": 0.008229561200923788,
         "nettoafkast_pct": 0.82
       },
-      "score": 69.6,
+      "score": 69.5,
       "score_breakdown": {
-        "score": 69.6,
+        "score": 69.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -118088,9 +118197,9 @@
         "nettoafkast": 0.0002861823361823362,
         "nettoafkast_pct": 0.03
       },
-      "score": 53.5,
+      "score": 53.4,
       "score_breakdown": {
-        "score": 53.5,
+        "score": 53.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -118306,9 +118415,9 @@
         "nettoafkast": -0.0038858925143953936,
         "nettoafkast_pct": -0.39
       },
-      "score": 33.5,
+      "score": 33.4,
       "score_breakdown": {
-        "score": 33.5,
+        "score": 33.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -118415,9 +118524,9 @@
         "nettoafkast": 0.0024101328903654486,
         "nettoafkast_pct": 0.24
       },
-      "score": 72.1,
+      "score": 72.0,
       "score_breakdown": {
-        "score": 72.1,
+        "score": 72.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -118633,9 +118742,9 @@
         "nettoafkast": 0.0014811526479750778,
         "nettoafkast_pct": 0.15
       },
-      "score": 64.5,
+      "score": 64.4,
       "score_breakdown": {
-        "score": 64.5,
+        "score": 64.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -119178,9 +119287,9 @@
         "nettoafkast": -0.004715177797051171,
         "nettoafkast_pct": -0.47
       },
-      "score": 58.6,
+      "score": 58.5,
       "score_breakdown": {
-        "score": 58.6,
+        "score": 58.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -119396,9 +119505,9 @@
         "nettoafkast": 0.0006611436950146628,
         "nettoafkast_pct": 0.07
       },
-      "score": 67.0,
+      "score": 66.9,
       "score_breakdown": {
-        "score": 67.0,
+        "score": 66.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -119505,9 +119614,9 @@
         "nettoafkast": -0.0035509382362295477,
         "nettoafkast_pct": -0.36
       },
-      "score": 41.8,
+      "score": 41.7,
       "score_breakdown": {
-        "score": 41.8,
+        "score": 41.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -119614,9 +119723,9 @@
         "nettoafkast": 0.010997120418848167,
         "nettoafkast_pct": 1.1
       },
-      "score": 54.6,
+      "score": 54.5,
       "score_breakdown": {
-        "score": 54.6,
+        "score": 54.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -119625,7 +119734,7 @@
         },
         "mispricing_percentile": 42,
         "nettoafkast_percentile": 80,
-        "motivation_percentile": 55,
+        "motivation_percentile": 56,
         "kvalitet_percentile": 27,
         "motivation_detail": {
           "score": 54.1,
@@ -120050,9 +120159,9 @@
         "nettoafkast": -0.0005798140770252324,
         "nettoafkast_pct": -0.06
       },
-      "score": 36.9,
+      "score": 36.8,
       "score_breakdown": {
-        "score": 36.9,
+        "score": 36.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -120388,7 +120497,7 @@
         },
         "mispricing_percentile": 28,
         "nettoafkast_percentile": 57,
-        "motivation_percentile": 39,
+        "motivation_percentile": 40,
         "kvalitet_percentile": 51,
         "motivation_detail": {
           "score": 48.7,
@@ -120486,9 +120595,9 @@
         "nettoafkast": 0.0024101328903654486,
         "nettoafkast_pct": 0.24
       },
-      "score": 45.8,
+      "score": 45.7,
       "score_breakdown": {
-        "score": 45.8,
+        "score": 45.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -121476,7 +121585,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 84,
+        "mispricing_percentile": 83,
         "nettoafkast_percentile": 83,
         "motivation_percentile": 63,
         "kvalitet_percentile": 35,
@@ -121586,7 +121695,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 62,
-        "nettoafkast_percentile": 71,
+        "nettoafkast_percentile": 70,
         "motivation_percentile": 87,
         "kvalitet_percentile": 43,
         "motivation_detail": {
@@ -121903,9 +122012,9 @@
         "nettoafkast": 0.027931981981981983,
         "nettoafkast_pct": 2.79
       },
-      "score": 82.2,
+      "score": 82.1,
       "score_breakdown": {
-        "score": 82.2,
+        "score": 82.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -122012,9 +122121,9 @@
         "nettoafkast": 0.0023952870892797874,
         "nettoafkast_pct": 0.24
       },
-      "score": 57.7,
+      "score": 57.6,
       "score_breakdown": {
-        "score": 57.7,
+        "score": 57.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -122239,7 +122348,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 85,
+        "mispricing_percentile": 84,
         "nettoafkast_percentile": 91,
         "motivation_percentile": 71,
         "kvalitet_percentile": 49,
@@ -122884,9 +122993,9 @@
         "nettoafkast": 0.0020913965087281795,
         "nettoafkast_pct": 0.21
       },
-      "score": 73.3,
+      "score": 73.2,
       "score_breakdown": {
-        "score": 73.3,
+        "score": 73.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -123211,9 +123320,9 @@
         "nettoafkast": 0.0064357605177993524,
         "nettoafkast_pct": 0.64
       },
-      "score": 75.5,
+      "score": 75.4,
       "score_breakdown": {
-        "score": 75.5,
+        "score": 75.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -123320,16 +123429,16 @@
         "nettoafkast": 0.001075754060324826,
         "nettoafkast_pct": 0.11
       },
-      "score": 53.1,
+      "score": 53.0,
       "score_breakdown": {
-        "score": 53.1,
+        "score": 53.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 54,
+        "mispricing_percentile": 53,
         "nettoafkast_percentile": 46,
         "motivation_percentile": 69,
         "kvalitet_percentile": 40,
@@ -123429,9 +123538,9 @@
         "nettoafkast": -0.00391430667644901,
         "nettoafkast_pct": -0.39
       },
-      "score": 42.6,
+      "score": 42.5,
       "score_breakdown": {
-        "score": 42.6,
+        "score": 42.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -123538,9 +123647,9 @@
         "nettoafkast": 0.007234064080944351,
         "nettoafkast_pct": 0.72
       },
-      "score": 64.1,
+      "score": 64.0,
       "score_breakdown": {
-        "score": 64.1,
+        "score": 64.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -124737,9 +124846,9 @@
         "nettoafkast": -0.010058460254537868,
         "nettoafkast_pct": -1.01
       },
-      "score": 15.3,
+      "score": 15.2,
       "score_breakdown": {
-        "score": 15.3,
+        "score": 15.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -124846,9 +124955,9 @@
         "nettoafkast": 0.01890713902308105,
         "nettoafkast_pct": 1.89
       },
-      "score": 86.1,
+      "score": 86.0,
       "score_breakdown": {
-        "score": 86.1,
+        "score": 86.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -124955,9 +125064,9 @@
         "nettoafkast": 0.006939036544850498,
         "nettoafkast_pct": 0.69
       },
-      "score": 74.4,
+      "score": 74.3,
       "score_breakdown": {
-        "score": 74.4,
+        "score": 74.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -125391,23 +125500,23 @@
         "nettoafkast": -0.002772402327514547,
         "nettoafkast_pct": -0.28
       },
-      "score": 45.7,
+      "score": 45.9,
       "score_breakdown": {
-        "score": 45.7,
+        "score": 45.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 82,
+        "mispricing_percentile": 81,
         "nettoafkast_percentile": 24,
-        "motivation_percentile": 13,
+        "motivation_percentile": 14,
         "kvalitet_percentile": 33,
         "motivation_detail": {
-          "score": 39.3,
+          "score": 40.0,
           "liggetid_dage": 107,
-          "liggetid_percentile": 37,
+          "liggetid_percentile": 38,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -125500,9 +125609,9 @@
         "nettoafkast": -0.007547693609818028,
         "nettoafkast_pct": -0.75
       },
-      "score": 11.0,
+      "score": 11.2,
       "score_breakdown": {
-        "score": 11.0,
+        "score": 11.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -125511,12 +125620,12 @@
         },
         "mispricing_percentile": 11,
         "nettoafkast_percentile": 5,
-        "motivation_percentile": 13,
+        "motivation_percentile": 14,
         "kvalitet_percentile": 26,
         "motivation_detail": {
-          "score": 39.3,
+          "score": 40.0,
           "liggetid_dage": 107,
-          "liggetid_percentile": 37,
+          "liggetid_percentile": 38,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -125609,9 +125718,9 @@
         "nettoafkast": 0.0013982185273159146,
         "nettoafkast_pct": 0.14
       },
-      "score": 68.0,
+      "score": 68.3,
       "score_breakdown": {
-        "score": 68.0,
+        "score": 68.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -125620,12 +125729,12 @@
         },
         "mispricing_percentile": 93,
         "nettoafkast_percentile": 47,
-        "motivation_percentile": 61,
+        "motivation_percentile": 63,
         "kvalitet_percentile": 43,
         "motivation_detail": {
-          "score": 56.8,
+          "score": 57.7,
           "liggetid_dage": 120,
-          "liggetid_percentile": 41,
+          "liggetid_percentile": 42,
           "prisnedslag_pct": 2,
           "price_cut_count": 1,
           "was_relisted": true,
@@ -125718,9 +125827,9 @@
         "nettoafkast": -0.004998525641025641,
         "nettoafkast_pct": -0.5
       },
-      "score": 31.0,
+      "score": 31.2,
       "score_breakdown": {
-        "score": 31.0,
+        "score": 31.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -125729,12 +125838,12 @@
         },
         "mispricing_percentile": 44,
         "nettoafkast_percentile": 13,
-        "motivation_percentile": 16,
+        "motivation_percentile": 17,
         "kvalitet_percentile": 63,
         "motivation_detail": {
-          "score": 41.2,
+          "score": 41.9,
           "liggetid_dage": 121,
-          "liggetid_percentile": 43,
+          "liggetid_percentile": 45,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -125827,9 +125936,9 @@
         "nettoafkast": -0.009569296268469822,
         "nettoafkast_pct": -0.96
       },
-      "score": 21.1,
+      "score": 21.3,
       "score_breakdown": {
-        "score": 21.1,
+        "score": 21.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -125841,9 +125950,9 @@
         "motivation_percentile": 82,
         "kvalitet_percentile": 27,
         "motivation_detail": {
-          "score": 70.7,
+          "score": 71.2,
           "liggetid_dage": 139,
-          "liggetid_percentile": 46,
+          "liggetid_percentile": 47,
           "prisnedslag_pct": 17,
           "price_cut_count": 1,
           "was_relisted": true,
@@ -125936,9 +126045,9 @@
         "nettoafkast": -0.006005937846836848,
         "nettoafkast_pct": -0.6
       },
-      "score": 33.5,
+      "score": 33.7,
       "score_breakdown": {
-        "score": 33.5,
+        "score": 33.7,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -125947,12 +126056,12 @@
         },
         "mispricing_percentile": 35,
         "nettoafkast_percentile": 9,
-        "motivation_percentile": 72,
+        "motivation_percentile": 73,
         "kvalitet_percentile": 27,
         "motivation_detail": {
-          "score": 63.9,
+          "score": 64.6,
           "liggetid_dage": 146,
-          "liggetid_percentile": 49,
+          "liggetid_percentile": 50,
           "prisnedslag_pct": 5,
           "price_cut_count": 1,
           "was_relisted": true,
@@ -126045,9 +126154,9 @@
         "nettoafkast": -0.007188016341352701,
         "nettoafkast_pct": -0.72
       },
-      "score": 32.3,
+      "score": 32.6,
       "score_breakdown": {
-        "score": 32.3,
+        "score": 32.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -126056,12 +126165,12 @@
         },
         "mispricing_percentile": 59,
         "nettoafkast_percentile": 5,
-        "motivation_percentile": 22,
+        "motivation_percentile": 24,
         "kvalitet_percentile": 28,
         "motivation_detail": {
-          "score": 43.6,
+          "score": 44.2,
           "liggetid_dage": 153,
-          "liggetid_percentile": 51,
+          "liggetid_percentile": 53,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -126154,9 +126263,9 @@
         "nettoafkast": -0.003908002936857563,
         "nettoafkast_pct": -0.39
       },
-      "score": 44.0,
+      "score": 44.2,
       "score_breakdown": {
-        "score": 44.0,
+        "score": 44.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -126165,12 +126274,12 @@
         },
         "mispricing_percentile": 49,
         "nettoafkast_percentile": 18,
-        "motivation_percentile": 70,
+        "motivation_percentile": 71,
         "kvalitet_percentile": 52,
         "motivation_detail": {
-          "score": 62.8,
+          "score": 63.5,
           "liggetid_dage": 165,
-          "liggetid_percentile": 54,
+          "liggetid_percentile": 55,
           "prisnedslag_pct": 3,
           "price_cut_count": 1,
           "was_relisted": true,
@@ -126263,9 +126372,9 @@
         "nettoafkast": -0.008412574222843172,
         "nettoafkast_pct": -0.84
       },
-      "score": 21.1,
+      "score": 21.4,
       "score_breakdown": {
-        "score": 21.1,
+        "score": 21.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -126274,12 +126383,12 @@
         },
         "mispricing_percentile": 21,
         "nettoafkast_percentile": 3,
-        "motivation_percentile": 27,
+        "motivation_percentile": 29,
         "kvalitet_percentile": 65,
         "motivation_detail": {
-          "score": 45.2,
+          "score": 45.8,
           "liggetid_dage": 169,
-          "liggetid_percentile": 57,
+          "liggetid_percentile": 58,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -126372,9 +126481,9 @@
         "nettoafkast": -0.001880852994555354,
         "nettoafkast_pct": -0.19
       },
-      "score": 50.0,
+      "score": 50.1,
       "score_breakdown": {
-        "score": 50.0,
+        "score": 50.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -126386,9 +126495,9 @@
         "motivation_percentile": 66,
         "kvalitet_percentile": 40,
         "motivation_detail": {
-          "score": 59.8,
+          "score": 60.4,
           "liggetid_dage": 171,
-          "liggetid_percentile": 59,
+          "liggetid_percentile": 60,
           "prisnedslag_pct": 5,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -126481,9 +126590,9 @@
         "nettoafkast": -0.00138670465337132,
         "nettoafkast_pct": -0.14
       },
-      "score": 55.8,
+      "score": 55.9,
       "score_breakdown": {
-        "score": 55.8,
+        "score": 55.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -126492,12 +126601,12 @@
         },
         "mispricing_percentile": 71,
         "nettoafkast_percentile": 31,
-        "motivation_percentile": 75,
+        "motivation_percentile": 76,
         "kvalitet_percentile": 34,
         "motivation_detail": {
-          "score": 66.7,
+          "score": 67.3,
           "liggetid_dage": 172,
-          "liggetid_percentile": 62,
+          "liggetid_percentile": 63,
           "prisnedslag_pct": 4,
           "price_cut_count": 1,
           "was_relisted": true,
@@ -126600,13 +126709,13 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 79,
-        "nettoafkast_percentile": 22,
-        "motivation_percentile": 92,
+        "nettoafkast_percentile": 21,
+        "motivation_percentile": 93,
         "kvalitet_percentile": 32,
         "motivation_detail": {
-          "score": 78.0,
+          "score": 78.3,
           "liggetid_dage": 174,
-          "liggetid_percentile": 64,
+          "liggetid_percentile": 65,
           "prisnedslag_pct": 16,
           "price_cut_count": 3,
           "was_relisted": true,
@@ -126699,23 +126808,23 @@
         "nettoafkast": -0.008264639884183859,
         "nettoafkast_pct": -0.83
       },
-      "score": 29.2,
+      "score": 29.3,
       "score_breakdown": {
-        "score": 29.2,
+        "score": 29.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 20,
+        "mispricing_percentile": 19,
         "nettoafkast_percentile": 3,
         "motivation_percentile": 89,
         "kvalitet_percentile": 27,
         "motivation_detail": {
-          "score": 75.4,
+          "score": 75.8,
           "liggetid_dage": 177,
-          "liggetid_percentile": 67,
+          "liggetid_percentile": 68,
           "prisnedslag_pct": 14,
           "price_cut_count": 1,
           "was_relisted": true,
@@ -126808,9 +126917,9 @@
         "nettoafkast": -0.0022528021015761823,
         "nettoafkast_pct": -0.23
       },
-      "score": 42.0,
+      "score": 42.3,
       "score_breakdown": {
-        "score": 42.0,
+        "score": 42.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -126819,12 +126928,12 @@
         },
         "mispricing_percentile": 57,
         "nettoafkast_percentile": 27,
-        "motivation_percentile": 41,
+        "motivation_percentile": 43,
         "kvalitet_percentile": 31,
         "motivation_detail": {
-          "score": 49.1,
+          "score": 49.6,
           "liggetid_dage": 180,
-          "liggetid_percentile": 70,
+          "liggetid_percentile": 71,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -126917,9 +127026,9 @@
         "nettoafkast": -0.0016845656192236598,
         "nettoafkast_pct": -0.17
       },
-      "score": 53.3,
+      "score": 53.4,
       "score_breakdown": {
-        "score": 53.3,
+        "score": 53.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -126927,13 +127036,13 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 64,
-        "nettoafkast_percentile": 30,
+        "nettoafkast_percentile": 29,
         "motivation_percentile": 75,
         "kvalitet_percentile": 40,
         "motivation_detail": {
-          "score": 66.3,
+          "score": 66.9,
           "liggetid_dage": 194,
-          "liggetid_percentile": 72,
+          "liggetid_percentile": 73,
           "prisnedslag_pct": 2,
           "price_cut_count": 1,
           "was_relisted": true,
@@ -127026,9 +127135,9 @@
         "nettoafkast": -0.001880852994555354,
         "nettoafkast_pct": -0.19
       },
-      "score": 61.1,
+      "score": 61.2,
       "score_breakdown": {
-        "score": 61.1,
+        "score": 61.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -127040,9 +127149,9 @@
         "motivation_percentile": 74,
         "kvalitet_percentile": 40,
         "motivation_detail": {
-          "score": 65.7,
+          "score": 66.2,
           "liggetid_dage": 196,
-          "liggetid_percentile": 75,
+          "liggetid_percentile": 76,
           "prisnedslag_pct": 7,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -127135,9 +127244,9 @@
         "nettoafkast": -0.001880852994555354,
         "nettoafkast_pct": -0.19
       },
-      "score": 52.1,
+      "score": 52.4,
       "score_breakdown": {
-        "score": 52.1,
+        "score": 52.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -127146,10 +127255,10 @@
         },
         "mispricing_percentile": 72,
         "nettoafkast_percentile": 29,
-        "motivation_percentile": 48,
+        "motivation_percentile": 50,
         "kvalitet_percentile": 51,
         "motivation_detail": {
-          "score": 51.5,
+          "score": 51.9,
           "liggetid_dage": 211,
           "liggetid_percentile": 78,
           "prisnedslag_pct": 0,
@@ -127244,9 +127353,9 @@
         "nettoafkast": -0.001880852994555354,
         "nettoafkast_pct": -0.19
       },
-      "score": 66.8,
+      "score": 66.9,
       "score_breakdown": {
-        "score": 66.8,
+        "score": 66.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -127255,12 +127364,12 @@
         },
         "mispricing_percentile": 84,
         "nettoafkast_percentile": 29,
-        "motivation_percentile": 89,
+        "motivation_percentile": 90,
         "kvalitet_percentile": 68,
         "motivation_detail": {
-          "score": 75.8,
+          "score": 76.2,
           "liggetid_dage": 232,
-          "liggetid_percentile": 80,
+          "liggetid_percentile": 81,
           "prisnedslag_pct": 8,
           "price_cut_count": 1,
           "was_relisted": true,
@@ -127353,9 +127462,9 @@
         "nettoafkast": -0.010063543618571726,
         "nettoafkast_pct": -1.01
       },
-      "score": 21.0,
+      "score": 21.1,
       "score_breakdown": {
-        "score": 21.0,
+        "score": 21.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -127364,10 +127473,10 @@
         },
         "mispricing_percentile": 6,
         "nettoafkast_percentile": 1,
-        "motivation_percentile": 79,
+        "motivation_percentile": 80,
         "kvalitet_percentile": 27,
         "motivation_detail": {
-          "score": 69.3,
+          "score": 69.6,
           "liggetid_dage": 246,
           "liggetid_percentile": 83,
           "prisnedslag_pct": 8,
@@ -127462,9 +127571,9 @@
         "nettoafkast": -0.0030778582930756845,
         "nettoafkast_pct": -0.31
       },
-      "score": 64.3,
+      "score": 64.4,
       "score_breakdown": {
-        "score": 64.3,
+        "score": 64.4,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -127476,7 +127585,7 @@
         "motivation_percentile": 94,
         "kvalitet_percentile": 73,
         "motivation_detail": {
-          "score": 79.3,
+          "score": 79.6,
           "liggetid_dage": 250,
           "liggetid_percentile": 86,
           "prisnedslag_pct": 11,
@@ -127571,9 +127680,9 @@
         "nettoafkast": -0.009501716628234692,
         "nettoafkast_pct": -0.95
       },
-      "score": 22.1,
+      "score": 22.3,
       "score_breakdown": {
-        "score": 22.1,
+        "score": 22.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -127582,10 +127691,10 @@
         },
         "mispricing_percentile": 9,
         "nettoafkast_percentile": 1,
-        "motivation_percentile": 57,
+        "motivation_percentile": 58,
         "kvalitet_percentile": 66,
         "motivation_detail": {
-          "score": 54.7,
+          "score": 55.0,
           "liggetid_dage": 268,
           "liggetid_percentile": 88,
           "prisnedslag_pct": 0,
@@ -127691,10 +127800,10 @@
         },
         "mispricing_percentile": 79,
         "nettoafkast_percentile": 12,
-        "motivation_percentile": 95,
+        "motivation_percentile": 96,
         "kvalitet_percentile": 64,
         "motivation_detail": {
-          "score": 80.9,
+          "score": 81.2,
           "liggetid_dage": 278,
           "liggetid_percentile": 91,
           "prisnedslag_pct": 11,
@@ -127803,9 +127912,9 @@
         "motivation_percentile": 75,
         "kvalitet_percentile": 30,
         "motivation_detail": {
-          "score": 66.2,
+          "score": 66.5,
           "liggetid_dage": 298,
-          "liggetid_percentile": 93,
+          "liggetid_percentile": 94,
           "prisnedslag_pct": 0,
           "price_cut_count": 0,
           "was_relisted": true,
@@ -127912,7 +128021,7 @@
         "motivation_percentile": 89,
         "kvalitet_percentile": 28,
         "motivation_detail": {
-          "score": 75.2,
+          "score": 75.4,
           "liggetid_dage": 598,
           "liggetid_percentile": 96,
           "prisnedslag_pct": 11,
@@ -128007,9 +128116,9 @@
         "nettoafkast": -0.0031605746209098164,
         "nettoafkast_pct": -0.32
       },
-      "score": 57.1,
+      "score": 57.2,
       "score_breakdown": {
-        "score": 57.1,
+        "score": 57.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -128017,11 +128126,11 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 88,
-        "nettoafkast_percentile": 22,
-        "motivation_percentile": 63,
+        "nettoafkast_percentile": 21,
+        "motivation_percentile": 64,
         "kvalitet_percentile": 26,
         "motivation_detail": {
-          "score": 57.8,
+          "score": 58.1,
           "liggetid_dage": 607,
           "liggetid_percentile": 99,
           "prisnedslag_pct": 0,
@@ -128564,7 +128673,7 @@
         "mispricing_percentile": 50,
         "nettoafkast_percentile": 42,
         "motivation_percentile": 31,
-        "kvalitet_percentile": 58,
+        "kvalitet_percentile": 59,
         "motivation_detail": {
           "score": 46.3,
           "liggetid_dage": 114,
@@ -129533,9 +129642,9 @@
         "nettoafkast": 0.006939036544850498,
         "nettoafkast_pct": 0.69
       },
-      "score": 78.1,
+      "score": 78.0,
       "score_breakdown": {
-        "score": 78.1,
+        "score": 78.0,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -129651,7 +129760,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 68,
+        "mispricing_percentile": 67,
         "nettoafkast_percentile": 57,
         "motivation_percentile": 49,
         "kvalitet_percentile": 30,
@@ -129762,7 +129871,7 @@
         },
         "mispricing_percentile": 36,
         "nettoafkast_percentile": 63,
-        "motivation_percentile": 73,
+        "motivation_percentile": 72,
         "kvalitet_percentile": 60,
         "motivation_detail": {
           "score": 64.5,
@@ -129979,7 +130088,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 9,
-        "nettoafkast_percentile": 30,
+        "nettoafkast_percentile": 29,
         "motivation_percentile": 53,
         "kvalitet_percentile": 29,
         "motivation_detail": {
@@ -130514,9 +130623,9 @@
         "nettoafkast": -7.717622080679405e-05,
         "nettoafkast_pct": -0.01
       },
-      "score": 54.4,
+      "score": 54.3,
       "score_breakdown": {
-        "score": 54.4,
+        "score": 54.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -130732,9 +130841,9 @@
         "nettoafkast": 0.00416994301994302,
         "nettoafkast_pct": 0.42
       },
-      "score": 55.7,
+      "score": 55.6,
       "score_breakdown": {
-        "score": 55.7,
+        "score": 55.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -131639,7 +131748,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 67,
-        "nettoafkast_percentile": 22,
+        "nettoafkast_percentile": 21,
         "motivation_percentile": 98,
         "kvalitet_percentile": 73,
         "motivation_detail": {
@@ -132185,7 +132294,7 @@
         },
         "mispricing_percentile": 50,
         "nettoafkast_percentile": 94,
-        "motivation_percentile": 83,
+        "motivation_percentile": 82,
         "kvalitet_percentile": 40,
         "motivation_detail": {
           "score": 71.2,
@@ -132512,7 +132621,7 @@
         },
         "mispricing_percentile": 5,
         "nettoafkast_percentile": 27,
-        "motivation_percentile": 83,
+        "motivation_percentile": 82,
         "kvalitet_percentile": 68,
         "motivation_detail": {
           "score": 71.2,
@@ -132610,9 +132719,9 @@
         "nettoafkast": 0.005380278884462152,
         "nettoafkast_pct": 0.54
       },
-      "score": 60.6,
+      "score": 60.5,
       "score_breakdown": {
-        "score": 60.6,
+        "score": 60.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -133373,9 +133482,9 @@
         "nettoafkast": 0.010052512562814071,
         "nettoafkast_pct": 1.01
       },
-      "score": 65.7,
+      "score": 65.6,
       "score_breakdown": {
-        "score": 65.7,
+        "score": 65.6,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -133591,9 +133700,9 @@
         "nettoafkast": 0.007807466063348417,
         "nettoafkast_pct": 0.78
       },
-      "score": 66.0,
+      "score": 65.9,
       "score_breakdown": {
-        "score": 66.0,
+        "score": 65.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -133929,7 +134038,7 @@
         },
         "mispricing_percentile": 39,
         "nettoafkast_percentile": 64,
-        "motivation_percentile": 62,
+        "motivation_percentile": 61,
         "kvalitet_percentile": 43,
         "motivation_detail": {
           "score": 56.9,
@@ -134800,7 +134909,7 @@
           "kvalitet": 0.1
         },
         "mispricing_percentile": 8,
-        "nettoafkast_percentile": 22,
+        "nettoafkast_percentile": 21,
         "motivation_percentile": 66,
         "kvalitet_percentile": 68,
         "motivation_detail": {
@@ -135008,9 +135117,9 @@
         "nettoafkast": 0.0024101328903654486,
         "nettoafkast_pct": 0.24
       },
-      "score": 53.4,
+      "score": 53.3,
       "score_breakdown": {
-        "score": 53.4,
+        "score": 53.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -135235,7 +135344,7 @@
           "motivation": 0.2,
           "kvalitet": 0.1
         },
-        "mispricing_percentile": 75,
+        "mispricing_percentile": 74,
         "nettoafkast_percentile": 89,
         "motivation_percentile": 99,
         "kvalitet_percentile": 47,
@@ -136819,9 +136928,9 @@
         "nettoafkast": -0.00041938088829071335,
         "nettoafkast_pct": -0.04
       },
-      "score": 39.9,
+      "score": 39.8,
       "score_breakdown": {
-        "score": 39.9,
+        "score": 39.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -137255,9 +137364,9 @@
         "nettoafkast": 0.006928354978354978,
         "nettoafkast_pct": 0.69
       },
-      "score": 64.4,
+      "score": 64.3,
       "score_breakdown": {
-        "score": 64.4,
+        "score": 64.3,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -138345,9 +138454,9 @@
         "nettoafkast": -0.007950633552965028,
         "nettoafkast_pct": -0.8
       },
-      "score": 24.2,
+      "score": 24.1,
       "score_breakdown": {
-        "score": 24.2,
+        "score": 24.1,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -138454,9 +138563,9 @@
         "nettoafkast": 0.01156407506702413,
         "nettoafkast_pct": 1.16
       },
-      "score": 80.9,
+      "score": 80.8,
       "score_breakdown": {
-        "score": 80.9,
+        "score": 80.8,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -138672,9 +138781,9 @@
         "nettoafkast": 0.019329432624113477,
         "nettoafkast_pct": 1.93
       },
-      "score": 75.0,
+      "score": 74.9,
       "score_breakdown": {
-        "score": 75.0,
+        "score": 74.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -139622,7 +139731,7 @@
         },
         "mispricing_percentile": 4,
         "nettoafkast_percentile": 13,
-        "motivation_percentile": 83,
+        "motivation_percentile": 82,
         "kvalitet_percentile": 67,
         "motivation_detail": {
           "score": 71.2,
@@ -139938,9 +140047,9 @@
         "nettoafkast": -8.520055325034577e-05,
         "nettoafkast_pct": -0.01
       },
-      "score": 45.3,
+      "score": 45.2,
       "score_breakdown": {
-        "score": 45.3,
+        "score": 45.2,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -140047,9 +140156,9 @@
         "nettoafkast": 0.00045223665223665223,
         "nettoafkast_pct": 0.05
       },
-      "score": 47.0,
+      "score": 46.9,
       "score_breakdown": {
-        "score": 47.0,
+        "score": 46.9,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -140265,9 +140374,9 @@
         "nettoafkast": 0.004662332695984704,
         "nettoafkast_pct": 0.47
       },
-      "score": 66.6,
+      "score": 66.5,
       "score_breakdown": {
-        "score": 66.6,
+        "score": 66.5,
         "weights": {
           "mispricing": 0.4,
           "nettoafkast": 0.3,
@@ -268986,5 +269095,5 @@
       "sold_or_removed": true
     }
   ],
-  "scoring_last_updated": "2026-12-06T13:04:04.611390+00:00"
+  "scoring_last_updated": "2026-12-06T21:41:29.142886+00:00"
 }
